@@ -122,12 +122,14 @@ We partition the total variation into three parts:
     *   *Interpretation*: If $RE = 2$, a CRD would need twice as many replicates to get the same precision as this RCBD.
 
 ### 3.4 ANOVA Table (RCBD)
-| Source | DF | Sum of Squares (SS) | F |
-| :--- | :--- | :--- | :--- |
-| Treatment | $t-1$ | $b \sum (\bar{y}_{i.} - \bar{y}_{..})^2$ | $MSTrt/MSE$ |
-| Blocks | $b-1$ | $t \sum (\bar{y}_{.j} - \bar{y}_{..})^2$ | $MSBlk/MSE$ |
-| Error | $(t-1)(b-1)$ | By Subtraction | |
-| Total | $tb-1$ | $\sum \sum (y_{ij} - \bar{y}_{..})^2$ | |
+| Source | DF | Sum of Squares (SS) | Mean Square (MS) | F |
+| :--- | :--- | :--- | :--- | :--- |
+| Treatment | $t-1$ | $b \sum (\bar{y}_{i.} - \bar{y}_{..})^2$ | $MSTrt = \frac{SSTrt}{t-1}$ | $F_0 = \frac{MSTrt}{MSE}$ |
+| Blocks | $b-1$ | $t \sum (\bar{y}_{.j} - \bar{y}_{..})^2$ | $MSBlk = \frac{SSBlk}{b-1}$ | $F_{Blocks} = \frac{MSBlk}{MSE}$ |
+| Error | $(t-1)(b-1)$ | By Subtraction | $MSE = \frac{SSE}{(t-1)(b-1)}$ | |
+| Total | $tb-1$ | $\sum \sum (y_{ij} - \bar{y}_{..})^2$ | | |
+
+*   **By Subtraction**: $SS_{Error} = SS_{Total} - SS_{Trt} - SS_{Blocks}$
 
 ---
 
@@ -153,13 +155,15 @@ Total variation is partitioned into four components:
     $$ SS_{Total} = SS_{Trt} + SS_{Rows} + SS_{Cols} + SS_{Error} $$
 
 ### 4.3 ANOVA Table (LSD)
-| Source | DF | Sum of Squares (SS) | F |
-| :--- | :--- | :--- | :--- |
-| Rows | $t-1$ | $t \sum (\bar{y}_{.j.} - \bar{y}_{...})^2$ | $MSRow/MSE$ |
-| Columns | $t-1$ | $t \sum (\bar{y}_{..k} - \bar{y}_{...})^2$ | $MSCol/MSE$ |
-| Treatments | $t-1$ | $t \sum (\bar{y}_{i..} - \bar{y}_{...})^2$ | $MSTrt/MSE$ |
-| Error | $(t-1)(t-2)$ | By Subtraction | |
-| **Total** | $t^2 - 1$ | $\sum \sum \sum (y_{ijk} - \bar{y}_{...})^2$ | |
+| Source | DF | Sum of Squares (SS) | Mean Square (MS) | F |
+| :--- | :--- | :--- | :--- | :--- |
+| Rows | $t-1$ | $t \sum (\bar{y}_{.j.} - \bar{y}_{...})^2$ | $MSRow = \frac{SSRow}{t-1}$ | $F_{Row} = \frac{MSRow}{MSE}$ |
+| Columns | $t-1$ | $t \sum (\bar{y}_{..k} - \bar{y}_{...})^2$ | $MSCol = \frac{SSCol}{t-1}$ | $F_{Col} = \frac{MSCol}{MSE}$ |
+| Treatments | $t-1$ | $t \sum (\bar{y}_{i..} - \bar{y}_{...})^2$ | $MSTrt = \frac{SSTrt}{t-1}$ | $F_0 = \frac{MSTrt}{MSE}$ |
+| Error | $(t-1)(t-2)$ | By Subtraction | $MSE = \frac{SSE}{(t-1)(t-2)}$ | |
+| **Total** | $t^2 - 1$ | $\sum \sum \sum (y_{ijk} - \bar{y}_{...})^2$ | | |
+
+*   **By Subtraction**: $SS_{Error} = SS_{Total} - SS_{Trt} - SS_{Rows} - SS_{Cols}$
 
 ---
 
