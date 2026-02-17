@@ -1,0 +1,287 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Analysis of Fixed Effects Models
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Fixed Effects and Random Effects Models 
+The effects model can be described as a fixed effects model or a
+random effects model with respect to the nature of the treatment
+effects.
+• Fixed effects model
+In this case, specific levels of a certain factor are selected by the experimenter.
+Conclusions drawn apply only to the levels or treatments considered in the
+experiment and cannot be extended to similar treatments that are not
+considered.
+The model parameters (𝜇, 𝜏𝑖, 𝜎2) have to be estimated.
+--- Page 3 ---
+• Random effects model (Components of Variance model) 
+In this case, factor levels are selected randomly from a larger population of
+treatments.
+Conclusions drawn can be extended to all the treatments or factor levels in the
+population that were not explicitly considered in the experiment.
+The treatment effects (𝜏𝑖) become random variables and we are interested in
+estimating the variability of 𝜏𝑖 and conducting hypothesis tests about the
+aforementioned variability. We only consider fixed effects model in this
+course.
+--- Page 4 ---
+Single Factor Analysis of Variance for the Fixed 
+Effects Model 
+• Recall 𝑦𝑖., 𝑦𝑖., 𝑦.., 𝑦.. and linear statistical models.
+• It is assumed that errors, 𝜖𝑖𝑗’s are normally and independently
+distributed with mean zero and variance 𝜎2.
+• Therefore, observations 𝑦𝑖𝑗’s are normally and independently
+distributed with mean 𝜇 + 𝜏𝑖 and variance 𝜎2.
+• Recall the hypotheses in terms of treatment means and treatment
+effects for testing the equality of treatment means and testing that
+treatment effects are equal to zero.
+--- Page 5 ---
+• These hypothesis can be tested using Analysis of Variance.
+• With respect to the effects model, 𝜇 is considered as the grand or
+overall mean and can be written as
+• Treatment effects can be considered as deviations from the overall
+mean.
+
+--- Page 6 ---
+Decomposition of the Total Sum of Squares 
+• Sample variance can be used as a standard measure of variability.
+When 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) is divided by the appropriate number of degrees
+of freedom, we can obtain the sample variance of the 𝑦𝑖𝑗’s.
+Therefore, total sum of squares (𝑆𝑆(𝑇𝑜𝑡𝑎𝑙)) can be used as a
+measure of overall variability in data. Let us first consider the
+context of having equal n number of replicates for all t treatments.
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = σ𝑖=1
+𝑡 σ𝑗=1
+𝑛 𝑦𝑖𝑗 − 𝑦𝑖.
+2
+--- Page 7 ---
+• 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) can be written as 
+• The cross-product term on the right-hand side in the above equation 
+becomes zero, because 
+
+--- Page 8 ---
+• Therefore, Equation (2) becomes, 
+According to Equation (3), total variability in the data can be
+partitioned into a sum of squares of the differences between the
+treatment means and the grand mean and a sum of squares of the
+differences of observations within treatments from the treatment
+means. This is the fundamental ANOVA identity.
+
+--- Page 9 ---
+• Deviation of the observations within a treatment group from the
+treatment mean could be due to only random error and deviation
+of the treatment means from the grand mean can be considered as
+a measure of the differences between treatment means. This can
+be written as,
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆𝑇𝑟𝑡 + 𝑆𝑆𝐸 (4)                                         
+where 𝑆𝑆𝑇𝑟𝑡 − 𝑠𝑢𝑚 𝑜𝑓 𝑠𝑞𝑢𝑎𝑟𝑒𝑠 𝑏𝑒𝑡𝑤𝑒𝑒𝑛 𝑡𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠
+𝑆𝑆𝐸 − 𝑠𝑢𝑚 𝑜𝑓 𝑠𝑞𝑢𝑎𝑟𝑒𝑠 𝑤𝑖𝑡ℎ𝑖𝑛 𝑡𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠
+--- Page 10 ---
+Degrees of Freedom
+• Since there are 𝑛𝑡 (= 𝑁) observations, 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) has 𝑛𝑡 − 1 (=𝑁 − 1)
+degrees of freedom.
+• Since there are 𝑡 number of treatments or factor levels, 𝑆𝑆𝑇𝑟𝑡 has
+𝑡 − 1 degrees of freedom.
+• Since there are 𝑛 observations within each of the 𝑡 treatments, 𝑆𝑆𝐸
+has 𝑡(𝑛 − 1) degrees of freedom.
+--- Page 11 ---
+• 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) and 𝑆𝑆𝑇𝑟𝑡 in Equation (3) can be simplified and reduced 
+to 
+• Therefore, 
+𝑆𝑆𝐸 = 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) − 𝑆𝑆𝑇𝑟𝑡 (7) 
+
+--- Page 12 ---
+• Two estimates of 𝜎2 are given by the ANOVA identity based on the
+inherent variability within factor levels or treatments and the
+variability between treatments.
+• Sample variance in the 𝑖𝑡ℎ treatment is given by
+• Error sum of squares is given by
+
+--- Page 13 ---
+• When the term within square brackets in Equation (9) is divided by
+(𝑛 − 1), sample variance in the 𝑖𝑡ℎ treatment given in Equation (8)
+can be obtained.
+• A pooled estimate of the common variance within each of the 𝑡
+factor levels or treatments is given by,
+
+--- Page 14 ---
+• Furthermore, deviation of treatment means from the grand mean can
+be used to estimate 𝜎2, if there are no differences in treatment means.
+• If the treatment means are equal,
+•
+σ𝑖=1
+𝑡 ( ത𝑦𝑖.− ത𝑦..)2
+𝑡−1 estimates
+𝜎2
+𝑛 , therefore 𝑛
+σ𝑖−1
+𝑡 ( ത𝑦𝑖.− ത𝑦..)2
+𝑡−1 =
+𝑆𝑆𝑇𝑟𝑡
+𝑡−1 estimates 𝜎2.
+• If the treatment means are equal, the two estimates explored above
+should be approximately equal. If they are different, it can be
+suspected that the observed difference may be due to the differences
+in treatment means.
+--- Page 15 ---
+Treatment and error mean squares are given by
+Let us consider the expected values of these mean squares. 
+
+--- Page 16 ---
+
+--- Page 17 ---
+Substituting the effects model equation, 
+Note that 𝐸(𝜖𝑖𝑗) = 0. Therefore, terms consisting with  𝜖𝑖𝑗
+2 and 𝜖𝑖.
+2 can be replaced 
+with 𝜎2 and 𝑛𝜎2 respectively, in squaring and taking the expectation of the 
+quantity within brackets. Moreover, the cross products consisting with 𝜖𝑖𝑗 become 
+zero. 
+
+--- Page 18 ---
+• Similarly, it can be shown that
+• Therefore, estimates 𝜎2 and
+estimates 𝜎2 when the treatment means are equal (i.e., when 𝜏𝑖 = 0).
+When the treatment means are different, 𝐸(𝑀𝑆𝑇𝑟𝑡) is greater than
+𝜎2. Therefore, treatment and error sum of squares can be used to
+test for the equality of treatment means.
+
+--- Page 19 ---
+Cochran’s Theorem
+• If all 𝑁 observations of 𝑦𝑖𝑗 are independent and coming
+from the same normal distribution with mean 𝜇 and
+variance 𝜎2 and 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) is decomposed into 𝑘 sum of
+squares SS𝑟; each with degrees of freedom 𝑑𝑓𝑟, then
+ൗ𝑆𝑆𝑟
+𝜎2 terms are independent chi-square (𝜒2 ) distributed
+random variables with 𝑑𝑓𝑟 degrees of freedom if σ 𝑑𝑓𝑟 =
+𝑁 – 1.
+--- Page 20 ---
+• Now note that we have decomposed 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) into two sum of squares
+(𝑘 = 2); 𝑆𝑆𝑇𝑟𝑡 and 𝑆𝑆𝐸 in the ANOVA table where 𝐷𝑒𝑔𝑟𝑒𝑒𝑠 𝑜𝑓
+𝑓𝑟𝑒𝑒𝑑𝑜𝑚 𝑓𝑜𝑟 𝑆𝑆𝑇𝑟𝑡 + 𝐷𝑒𝑔𝑟𝑒𝑒𝑠 𝑜𝑓 𝑓𝑟𝑒𝑒𝑑𝑜𝑚 𝑓𝑜𝑟
+𝑆𝑆𝐸 = (𝑡 − 1) + (𝑁 − 𝑡) = 𝑁 − 1 = 𝐷𝑒𝑔𝑟𝑒𝑒𝑠 𝑜𝑓 𝑓𝑟𝑒𝑒𝑑𝑜𝑚 𝑓𝑜𝑟 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙).
+• If the null hypothesis of zero effects is true, then all 𝑁 observations of
+𝑦𝑖𝑗 have the same mean 𝜇 and the same variance 𝜎2 (under the constant
+variance assumption). If the normality and the independence assumptions
+are satisfied, then according to the Cochran’s theorem,
+𝑆𝑆𝑇𝑟𝑡
+𝜎2 and
+𝑆𝑆𝐸
+𝜎2 are
+independently distributed chi-square random variables with degrees of
+freedoms 𝑡 − 1 and 𝑁 − 𝑡 , respectively.
+--- Page 21 ---
+• Thus, the test statistic for testing the hypothesis of equality in
+treatment means is given by
+• The 𝐹 𝑟𝑎𝑡𝑖𝑜 (𝐹0) is distributed as 𝐹 with (𝑡 − 1) and (𝑁 − 𝑡) degrees
+of freedom under the null hypothesis of equality in treatment
+means.
+• The underlying theory is that the ratio of independent
+𝜒2 distributed variables divided by their degrees of freedoms
+follows a F distribution with corresponding degrees freedoms of
+two 𝜒2 distributions.
+
+--- Page 22 ---
+• It was observed that 𝑀𝑆𝐸 is an unbiased estimator of 𝜎2.
+Furthermore, 𝑀𝑆𝑇𝑟𝑡 is an unbiased estimator of 𝜎2, when the null
+hypothesis is true. Nevertheless, 𝐸(𝑀𝑆𝑇𝑟𝑡) is greater than 𝜎2 when
+the treatment means are different. Therefore, null hypothesis is
+rejected for large values of the test statistic, suggesting an upper-
+tail, one-tail critical region.
+Rejection criteria 
+• Let 𝐹0 be the computed 𝐹 𝑟𝑎𝑡𝑖𝑜 and 𝐹𝛼,𝑡−1,𝑁−𝑡 be the critical value. If
+𝐹0 > 𝐹𝛼,𝑡−1,𝑁−𝑡 , we reject the null hypothesis and conclude that there
+are differences in the treatment means.
+--- Page 23 ---
+Unbalanced Data 
+• Designs with unequal number of replicates are said to be
+unbalanced. The procedure explained above can be used with a
+small modification. Let 𝑛𝑖 be the number of observations in the 𝑖𝑡ℎ
+treatment and 𝑁 = σ𝑖=1
+𝑡 𝑛𝑖 where 𝑖 = 1, 2, . . . , 𝑡. The working
+formulas given by Equations (5) and (6) can be rewritten as given
+below.
+
+--- Page 24 ---
+Advantages of a balanced design 
+1. In the test, the variance 𝜎2 is assumed to be constant for all 
+levels of the factor. The test statistic, 𝐹 𝑟𝑎𝑡𝑖𝑜 (𝐹0) is relatively 
+insensitive to small departures from the said assumption in a 
+balanced design compared to an unbalanced design. 
+2. Furthermore, power of the test is maximized in a balanced 
+design. 
+ 
+--- Page 25 ---
+Example 
+(Example 3.1 Design and Analysis of Experiments by D.C. Montgomery) 
+• An engineer is interested in determining if the Radio Frequency
+(RF) power setting affects the etch rate and runs a completely
+randomized experiment with four levels of RF power and five
+replicates. Observations obtained for the etch rate are given
+below. Write the model and the hypothesis. Construct the one-way
+ANOVA table and derive conclusions. Suppose that 𝛼 = 0.05.
+--- Page 26 ---
+Observed Etch Rate 
+RF Power 
+160 180 200 220 
+1 575 565 600 725 
+2 542 593 651 700 
+3 530 590 610 715 
+4 539 579 637 685 
+5 570 610 629 710 
+--- Page 27 ---
+Solution
+• The effects model for completely randomized design can be
+written as
+𝑦𝑖𝑗 = 𝜇 + 𝜏𝑖 + 𝜖𝑖𝑗 𝑓𝑜𝑟 𝑖 = 1, 2, … , 𝑡 𝑎𝑛𝑑 𝑗 = 1, 2, … , 𝑛𝑖
+where 𝑦𝑖𝑗 is the observation taken from the 𝑗𝑡ℎ experimental unit
+receiving the 𝑖𝑡ℎ factor level or treatment, 𝜇 is the grand or overall
+mean, 𝜏𝑖 is the effect of the 𝑖𝑡ℎ treatment (RF power level) and 𝜖𝑖𝑗 is
+the random error component. 𝜖𝑖𝑗’s are assumed to be normally and
+independently distributed random variables with mean zero and
+variance 𝜎2. The variance 𝜎2 is assumed to be constant for all levels
+of the factor.
+--- Page 28 ---
+• Hypothesis to be tested
+𝐻0: 𝜏1 = 𝜏2 = 𝜏3 = 𝜏4 = 0
+𝐻𝑎: 𝜏i ≠ 0 for at least one i. 
+• In order to calculate SS(Total) and SSTrt using formula (5) and (6)
+(or (13) and (14)), let us compute the treatment totals, treatment
+means, grand total and grand mean.
+--- Page 29 ---
+Observed Etch Rate 
+RF Power 
+160 180 200 220 
+1 575 565 600 725 
+2 542 593 651 700 
+3 530 590 610 715 
+4 539 579 637 685 
+5 570 610 629 710 
+Treatment Totals 2756 2937 3127 3535 12,355 
+Treatment Means 551.2 587.4 625.4 707.0 617.75 
+--- Page 30 ---
+• Using the simplified formulas of the sum of squares, 
+
+--- Page 31 ---
+• Complete the ANOVA table and make your conclusion at 0.05 
+level of significance.  
+Source of 
+variation 
+Degrees  of 
+freedom 
+Sum of 
+Squares 
+(SS) 
+Mean Sum of 
+Squares F ratio 
+Treatment-
+RF Power 
+(Between 
+Treatments) 
+Error 
+(Within 
+Treatments) 
+Total 

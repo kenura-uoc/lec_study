@@ -1,0 +1,6 @@
+--- Page 1 ---
+An electronics design engineer studies the effect of operating temperature and three types of face-
+plate glass on the light output of an oscilloscope tube.  
+To study the effect of temperature, glass type, and the interaction between these two factors, the 
+engineer uses a general linear model. 
+Source: Minitab Help Files 

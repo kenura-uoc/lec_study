@@ -1,0 +1,216 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Model Adequacy Checking
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Model Adequacy Checking 
+• Model adequacy checking is an important step in conducting an
+analysis of variance. In order to examine the adequacy of ANOVA
+procedure, validity of certain assumptions underlying the procedure
+can be assessed. These assumptions are as follows.
+1. The model describes the observations adequately.
+𝑦𝑖𝑗 = 𝜇 + 𝜏𝑖 + 𝜀𝑖𝑗
+2. Errors are normally and independently distributed with mean zero and
+constant variance 𝜎2.
+--- Page 3 ---
+• Residuals can be examined to check whether these assumptions 
+are satisfied. 
+• The model is said to be adequate if the residuals are structure less 
+and do not contain any obvious patterns. 
+𝑟𝑒𝑠𝑖𝑑𝑢𝑎𝑙 = 𝑜𝑏𝑠𝑒𝑟𝑣𝑒𝑑 𝑣𝑎𝑙𝑢𝑒 − 𝑝𝑟𝑒𝑑𝑖𝑐𝑡𝑒𝑑 𝑣𝑎𝑙𝑢𝑒
+𝑒𝑖𝑗 = 𝑦𝑖𝑗 − ො𝑦𝑖𝑗
+where, 
+𝑒𝑖𝑗 is the residual for the 𝑗𝑡ℎ observation receiving the 𝑖𝑡ℎ treatment, 
+𝑦𝑖𝑗 is the observation and ො𝑦𝑖𝑗 is the predicted value.
+--- Page 4 ---
+• Predicted value of 𝑦𝑖𝑗 is given by, 
+ො𝑦𝑖𝑗 = ො𝜇 + Ƹ𝜏𝑖
+= 𝑦.. + (𝑦𝑖. − 𝑦..) 
+= 𝑦𝑖.
+• Residual, 𝑒𝑖𝑗 can be considered as an estimate of the true, unknown 
+error term, 𝜖𝑖𝑗. 
+𝜖𝑖𝑗 = 𝑦𝑖𝑗 − 𝐸(𝑦𝑖𝑗) ; 𝐸(𝑦𝑖𝑗) = 𝜇 + 𝜏𝑖 .
+--- Page 5 ---
+The Normality Assumption 
+Normality assumption can be assessed using a histogram of
+residuals or a normal probability plot of residuals.
+1. By plotting a histogram of residuals
+• If 𝜖𝑖𝑗 ~𝑁(0, 𝜎2), then the plotted histogram of residuals should
+resemble a sample from a normal distribution centred at zero.
+• However, shape of the distribution of residuals can undergo
+substantial variations when small samples are considered.
+--- Page 6 ---
+2. By constructing a normal probability plot of residuals 
+• Even though the Histogram can be used as an approximate tool to assess the
+Normality assumption, an extremely useful procedure is to construct a Normal
+Probability plot of residuals as it is not a subjective approach.
+• The normal probability plot is constructed by plotting the theoretical
+percentiles of the normal distribution against the observed sample
+percentiles.
+• If the underlying distribution is normal, the points should approximately lie in
+a straight line. Deviations from a straight line suggest departures from
+normality.
+• Analysis of variance for the fixed effects model is only slightly affected by
+moderate departures from normality. Analysis of variance is considered to be
+robust to normality assumption since 𝐹 test is not severely affected by non-
+normality. Nevertheless, random effects model is more sensitive to the
+violation of this assumption.
+--- Page 7 ---
+
+--- Page 8 ---
+Statistical test for normality
+• We can perform a hypothesis testing to assess the
+normality assumption on error terms together with the
+normal probability plot.
+𝐻0: Errors are Normally distributed. 
+𝐻1: Errors are not Normally distributed    
+• We can apply Anderson Darling test, Shapiro test  and so 
+on. Let us learn applying these tests with examples.                                                                  
+--- Page 9 ---
+Identifying Outliers 
+• An outlier is a data point that is significantly different from the rest of the
+observations. Standardized residuals can be examined to check for
+outliers roughly.
+• Standardized residual for the 𝑗𝑡ℎ observation receiving the 𝑖𝑡ℎ treatment
+is as follows.
+• where 𝑒𝑖𝑗 is the residual and 𝑀𝑆𝐸 is the error mean square.
+
+--- Page 10 ---
+• If 𝜖𝑖𝑗 ~𝑁(0, 𝜎2), almost all of the standardized residuals should fall 
+within (−3,3) interval. 
+
+--- Page 11 ---
+• Hence, an observation with a standardized residual greater than 3 
+or 4 in absolute value can be considered as a potential outlier. 
+
+--- Page 12 ---
+• It is important to conduct further investigation in the presence of 
+potential outliers to determine their causes. 
+• A probable outlier may give more information about data.
+• Therefore, a suspected outlier should not be removed unless there 
+is reasonable statistical evidence suggesting its rejection. 
+--- Page 13 ---
+Plot of residuals against the order of 
+observations
+• Residuals can be plotted against  
+the order of observations in which 
+data were collected to investigate 
+the independence assumption on 
+the errors.  
+• In general, it can be said that there 
+is no serial correlation among 
+residuals, if the residuals are 
+distributed randomly around the 
+zero line with no obvious patterns.
+
+--- Page 14 ---
+• Presence of strong correlation
+between residuals indicates non-
+independence of errors.
+• Violation of independence is a
+potentially serious problem and steps
+should be taken during data
+collection stage to prevent the
+violation of this assumption, since it is
+hard to correct it once it has occurred.
+• Proper randomization is one such
+step to ensure independence of
+errors.
+• We can apply Runs test on residuals,
+Durbin Watson test on residuals to
+test for the independence assumption
+of errors. Let us learn the applications
+of these tests through examples.
+
+--- Page 15 ---
+Plot of Residuals versus Fitted Values 
+• If the model is correct and if the assumptions are satisfied, the
+residuals should be structure less. In particular, they should be
+unrelated to any other variables including predicted values.
+This means the plot should not reveal any obvious patterns.
+• Sometimes the variance of the errors increases or decreases as
+the magnitude of the observation increases thus violating the
+assumption of homogeneity of variance. If this were the case,
+the residuals would get larger or smaller as fitted values gets
+larger.
+--- Page 16 ---
+Non-constant Variance 
+• When the residual variance is not
+constant across the considered
+observations, it can be said that
+there is heteroscedasticity or non-
+constant error variance.
+• Non-constant variance can occur
+when the variance of the
+observation is proportional to the
+magnitude of the observation.
+
+--- Page 17 ---
+
+--- Page 18 ---
+• Non constant variance arises when the data follow a non-Normal, 
+skewed distributions. It can be expected as the variance tends to 
+be a function of mean in skewed distributions. 
+• When the experimental units are considerable heterogeneous, we 
+can expect the nonconstant variance. 
+• Small departure from the constant variance slightly affects the       
+F-test in balanced data. Therefore, it is advisable to choose equal 
+replicates, whenever possible.
+--- Page 19 ---
+Statistical Tests for Equality of Variance 
+• Although residual plots are frequently used to diagnose inequality 
+of variance, several statistical tests have also been proposed. These 
+tests may be viewed as formal tests of the hypotheses 
+𝐻0: 𝜎1
+2 = 𝜎2
+2 = 𝜎3
+2 = ⋯ 𝜎𝑡2
+𝐻1: At least one 𝜎𝑖
+2 is different from others
+Note: The widely used procedures are Bartlett’s test or modified
+Levene test. Let us learn the applications of these tests through
+examples.
+--- Page 20 ---
+• One of the approaches used in dealing with non-constant variance 
+is the application of variance stabilizing transformations. 
+• Analysis of variance can be conducted on transformed data and 
+conclusions can be made regarding the transformed population. 
+• It is important to select a suitable transformation.
+Dealing with non-constant variance
+--- Page 21 ---
+Knowledge on the theoretical distribution of the observations can 
+be used in selecting an appropriate transformation. e.g. 
+• For Poisson data,𝑦𝑖𝑗
+∗ = 𝑦𝑖𝑗 𝑜𝑟 𝑦𝑖𝑗
+∗ = 1 + 𝑦𝑖𝑗 can be used. 
+• For lognormal data, 𝑦𝑖𝑗
+∗ = log 𝑦𝑖𝑗 can be utilized. 
+• For proportions or binomial data expressed as fractions, 
+𝑦𝑖𝑗
+∗ = 𝑎𝑟𝑐𝑠𝑖𝑛 𝑦𝑖𝑗 can be used. 
+• Furthermore, Box-Cox method can be used in selecting an 
+appropriate transformation. 
+--- Page 22 ---
+
+--- Page 23 ---
+Plot of Residuals versus Other Variables 
+• Residuals can be plotted against
+other variables that might affect the
+response variable to determine
+whether these variables should be
+taken into consideration during
+experimentation.
+
+--- Page 24 ---
+• If there are obvious patterns
+in these plots, the considered
+variable might have an effect
+on the response.
+• Such variables must be
+included in the analysis or
+must be controlled during
+experimentation.
+

@@ -1,0 +1,151 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+More facts on designs
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Standard Latin Square 
+• A standard Latin square is a Latin square in which the letters in the
+first row and first column are arranged in the alphabetical order
+(natural order).
+• Standard Latin squares of orders 3 and 4 are given below. There is
+only one standard 3 × 3 Latin square and there are four standard
+4 × 4 Latin squares.
+𝐴 𝐵 𝐶
+𝐵 𝐴 𝐵
+𝐶 𝐶 𝐴
+Figure 1: Standard 3×3 Latin square 
+--- Page 3 ---
+Square 1 Square 2 Square 3 Square 4
+A B C D A B C D A B C D A B C D 
+B C D A B A D C B A D C B D A C 
+C D A B C D A B C D B A C A D B 
+D A B C D C B A D C A B D C B A 
+Figure 2: Standard 4×4 Latin squares 
+--- Page 4 ---
+Transformation Set 
+• A set of all the Latin squares obtained by permuting the rows,
+columns and symbols of a single Latin square is known as a
+transformation set.
+• Notice that in each standard Latin square of order 𝑝, the 𝑝 columns
+can be permuted in 𝑝! ways. While keeping a row fixed, the
+remaining (𝑝 − 1) rows can be permuted in (𝑝 − 1)! ways. Therefore
+𝑝!(𝑝 − 1)! different Latin squares can be obtained from one
+standard Latin square.
+𝑇𝑜𝑡𝑎𝑙 𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝐿𝑎𝑡𝑖𝑛 𝑠𝑞𝑢𝑎𝑟𝑒𝑠 𝑜𝑓 𝑜𝑟𝑑𝑒𝑟 𝑝
+= 𝑝!(𝑝 − 1)! × 𝑛𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑠𝑡𝑎𝑛𝑑𝑎𝑟𝑑 𝐿𝑎𝑡𝑖𝑛 𝑠𝑞𝑢𝑎𝑟𝑒𝑠 𝑜𝑓 𝑜𝑟𝑑𝑒𝑟 𝑝
+--- Page 5 ---
+Size of the square 
+Number of 
+standard squares 𝒑! (𝒑 − 𝟏)! 
+Total number of 
+Latin squares 
+3 × 3 1 12 12 
+4 × 4 4 144 576 
+5 × 5 56 2880 161,280 
+6 × 6 9408 86,400 812,851,200 
+--- Page 6 ---
+Orthogonal Latin Squares 
+• Two Latin squares of the same order (𝑝) are called as orthogonal, if
+when we superimpose them (i.e. place one on top of the other),
+each of the possible 𝑝2 ordered pairs of symbols occur exactly
+once.
+Example: A pair of orthogonal 3 × 3 Latin squares.
+
+--- Page 7 ---
+Conjugate and Self-conjugate Latin Squares 
+• A Latin square of order 𝑝 is said to be self-conjugate, if its
+arrangement in rows and arrangement in columns are the same.
+The 4×4 Latin square given below is self-conjugate.
+𝐴 𝐵 𝐶 𝐷
+𝐵 𝐶 𝐷 𝐴
+𝐶
+𝐷
+𝐷
+𝐴
+𝐴
+𝐵
+𝐵
+𝐶
+--- Page 8 ---
+Conjugate and Self-conjugate Latin Squares 
+• Two Latin squares of order 𝑝 are said to be conjugate, if the rows
+of one Latin square are the columns of the other.
+
+--- Page 9 ---
+Example (Blocking in the presence of a 
+gradient) 
+• There can be conditions or characteristics which are not uniform throughout
+the field or surrounding considered in the experiment. Blocking becomes
+useful in these cases.
+• Consider the following example.
+• Suppose that there are four treatments, A, B, C and D. There is a temperature
+gradient from the West to the East in the field. An approach that can be used
+to control the said nuisance source of variability, is to divide the field into 4
+blocks, each with four plots. Blocks are arranged perpendicular to the
+direction of the gradient. Hence, there may be relatively homogenous
+conditions within each block. Treatments are assigned to the plots within each
+block completely at random. Here, an RCBD with 4 blocks is used.
+--- Page 10 ---
+A B D C 
+D A B A 
+B D A B 
+C C C D 
+Western end of the field     Eastern end of the field
+Gradient
+High               Low
+          Block 1        Block 2        Block 3       Block 4
+--- Page 11 ---
+Balanced Incomplete Block Design (BIBD) 
+• There can be situations where it is not possible to run all the
+treatments within each block.
+• When all the comparisons among treatments are equally
+important, treatments can be allocated to blocks in a balanced
+way, such that the number of times any two treatments appear
+together within a block is the same for all pairs of treatments.
+• A Balanced Incomplete Block Design (BIBD) is an incomplete block
+design in which any pair of treatments occur together within a
+block the same number of times.
+--- Page 12 ---
+Treatment Block
+1 2 3 4 
+1 74 75 - 72 
+2 - 76 68 73 
+3 74 76 69 -
+4 76 - 73 76 
+An example is shown below. 
+--- Page 13 ---
+Pseudo-replication 
+• True replicates must be distinguished from repeated
+measurements and pseudo-replication. According to Hurlbert
+(1984), pseudo-replication refers to “the use of inferential statistics
+to test for treatment effects with data from experiments where either
+treatments are not replicated (though samples may be) or replicates
+are not statistically independent”.
+--- Page 14 ---
+• Example: Suppose that the effect of two types of fertilizers are
+being investigated. Two plots, each with 20 plants are available for
+the experiment. The two plots are assigned to the two fertilizer
+types completely at random. After one month, the growth in each
+plant is recorded. There are no true replicates in this experiment.
+Here, the plants are pseudo-replicates. The plots are randomly
+assigned to the fertilizer types (treatments). The plots are the
+experimental units. The plants within the same plot are not
+independent. The easiest approach to deal with this is to take the
+average of all the measurements from units within each plot and
+consider the average as the data from an experimental unit.
+Furthermore, each treatment must be applied to more than one
+experimental unit (plot) to get replicates.
+--- Page 15 ---
+Important Facts
+• Note: 
+• When there are no significant block effects (when there are no
+large differences between blocks), a CRD can be more efficient
+than an RCBD. Notice that an RCBD has a fewer degrees of
+freedom for MSE than a CRD.
+• Experiments might include a control group which can be used as a
+baseline. The experimental units in a control group do not receive
+the experimental treatment and sometimes they may receive a
+placebo.

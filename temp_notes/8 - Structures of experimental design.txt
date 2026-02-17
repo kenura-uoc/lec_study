@@ -1,0 +1,130 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Structures of Experimental Design
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Factors Determining the Sample Sizes 
+(Number of Replicates) 
+• Power of the hypothesis test (Testing for null hypothesis of equality in
+treatment means using the F test)
+• Desired length of confidence intervals
+• Significance level
+• Availability of experimental resources (limitations on experimental materials,
+labour, time, cost etc.)
+• Number of treatments
+• Based on a decision rule (size of the difference to be identified)
+• Sources of variation in the system of the study and their magnitudes
+It is desirable to have equal replication in CRD, whenever possible. However,
+unequal replication is justified when more information is required on a certain
+treatment.
+--- Page 3 ---
+Structures of Experimental Design 
+• An experimental design consists of a treatment structure and a design
+structure.
+• Randomization forms the link between the treatment structure and the
+design structure.
+• Treatment Structure
+• This refers to the set of treatments, treatment combinations or
+populations that have been selected for evaluation and comparison in
+the experiment.
+• It can involve a single factor or several factors (two or more). The
+selected structure should reflect the research hypothesis.
+--- Page 4 ---
+Types of Treatment Structures 
+• One-way treatment structure: Interested in investigating the effect of a single factor
+with k levels on the response. (e.g. types of fertilizer on yield or different drugs on heart
+rates)
+• Factorial treatment structure: Studying all possible combinations of levels of two or
+more factors simultaneously. Factors are crossed. There can be two-way treatment
+structure, three- way treatment structure up to n-way treatment structure. Let us consider
+an example for a two-way treatment structure (e.g. fertilizer * varieties). Suppose that
+there are two factors, 𝐴 and 𝐵, each with two levels. There will be a two-way treatment
+structure with 2 × 2 treatment combinations of A and B, 𝐴1𝐵1, 𝐴1𝐵2, 𝐴2𝐵1 and 𝐴2𝐵2 are
+the treatments.
+• Factorial treatment structures are useful in examining interactions among treatments. An
+interaction occurs when the effect of a factor differs over the levels of another factor.
+Conclusions drawn are valid over different experimental conditions. They increase the
+efficiency and generalizability.
+--- Page 5 ---
+Design Structure 
+• The design structure of an experiment involves the grouping of
+experimental units such that the variability of the units within the
+groups is less than that among all units prior to grouping.
+--- Page 6 ---
+Types of Design Structures 
+• Completely Randomized Design: All the experimental units are assumed to
+be homogenous or similar. The experimental units are assigned to treatments
+completely at random.
+• Randomized Complete Block Design: Experimental units are divided into
+blocks and a complete set of treatments is assigned to experimental units
+within each block, at random. It is assumed that the differences in treatment
+effects are independent of the blocks.
+• Incomplete Block Design: Used when the number of treatments exceeds the
+number of experimental units within a block.
+• Latin Square Design: Allows for blocking in two directions. If there are 𝑡
+treatments, 𝑡2 experimental units will be used. Treatments are assigned to
+experimental units arranged into a 𝑡 × 𝑡 square such that each treatment
+occurs only once in each row and only once in each column. It is assumed that
+the treatments are independent of row and column factors.
+--- Page 7 ---
+Examples 
+Write down the treatment structure and design structure for the following experiments.
+1. An experiment was conducted to study the effect of five types of fertilizers on the
+height of a certain variety of plant at the end of one month. Twenty homogenous
+plants were randomly assigned to the fertilizer types.
+2. An experimenter is interested in investigating the effect of five diets on the growth
+rate of white rats. Twenty rats that came from four litters (five rats from each litter)
+are available for the experiment. The experimenter is concerned that the rats from
+different litters might have different characteristics. Rats in each litter are assigned
+to the five diets randomly. The rats are subjected to the assigned diet for four weeks
+and the body weight gain of each rat was measured.
+--- Page 8 ---
+3. An investigator is studying the effect of four different ingredients on the
+reaction time of a chemical process. Only four runs can be made using one
+batch of new material. Furthermore, only four runs can be made in one day. It is
+possible that the reaction time depends on batch of material and the day on
+which the experiment is conducted.
+4. Suppose that an experiment was conducted using all combinations of two
+different lighting conditions and three different levels of protein in chicken feed
+to investigate their effect on the number of eggs laid by a certain breed of
+chickens. Twenty-four similar chickens were randomly assigned to the six
+treatment combinations and the total number of eggs laid by each chicken in a
+considered period was recorded.
+--- Page 9 ---
+Blocking 
+• When a nuisance factor is known and controllable, blocking can
+be used. Blocking is a design technique that can be used for the
+systematic mitigation or elimination of the effect of the said
+nuisance factor on the treatment comparisons. Therefore, it
+increases the precision with which treatment comparisons are
+made.
+--- Page 10 ---
+Blocking in the Presence of a Gradient 
+• There can be gradients in certain characteristics of plots. Blocking can be used
+to deal with variations such as temperature, soil and wind gradients. The
+gradient can be divided into smaller segments such that each block has a
+relatively similar gradient. This creates relatively homogeneous conditions
+within each block. Blocks are usually set up considering the physical features
+of the site where the experiment is conducted.
+
+--- Page 11 ---
+• A few sources of variation that are likely to introduce heterogeneity 
+to experimental units, providing the basis for grouping are as 
+follows. 
+• Time (shift, day, month, season, year etc.) 
+• Geographical location, region 
+• Personnel performing the experiment (machine operator, nurses) 
+• Age group, gender etc. 
+--- Page 12 ---
+Analysis of Covariance 
+• Analysis of covariance can often be used to measure and
+compensate for the effect of a nuisance factor, when the said
+nuisance factor is known and uncontrollable (e.g. relative humidity
+can be treated as a covariate). Adjustment for covariates reduces
+bias and increases precision.
+• Randomization is used to deal with nuisance factors which are
+unknown and uncontrollable. There can be systematic bias due to
+nuisance factors.

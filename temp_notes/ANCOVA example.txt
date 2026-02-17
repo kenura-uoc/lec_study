@@ -1,0 +1,12 @@
+--- Page 1 ---
+ANCOVA: Example 
+A teacher wants to know if three different studying techniques have an impact on exam scores, but 
+she wants to account for the current grade that the student already has in the class. 
+The teacher has performed an ANCOVA using the following variables: 
+• Factor variable: Studying Technique 
+• Covariate: Current Grade 
+• Response variable: Exam Score 
+The following table shows the dataset for the 15 students that were recruited to participate in the 
+study: 
+ 
+

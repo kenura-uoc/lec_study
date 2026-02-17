@@ -1,0 +1,33 @@
+--- Page 1 ---
+a) Apply the One-way ANOVA to test whether the mean lengths of the sucker mouth catfish 
+are different in three lakes at α = 0.05 level of significance.  
+b) Analyze the data in Table 1 using the Kruskal-Wallis test which is the non-parametric test 
+for One-way ANOVA. This should be considered if the model assumptions of One -way 
+ANOVA are not satisfied.  
+ 
+2. Two-Way Analysis of Variance (Two-way ANOVA for a balanced design) 
+Two species of chili plants were treated with commercial and home-made compost. At harvesting 
+stage, number of chilies were counted and recorded as given in Table 02 below.  
+Table 02: 
+No. Home-made compost Commercial compost 
+Species A Species B Species A Species B 
+1 16 8 14 7 
+2 12 6 17 9 
+3 15 9 19 8 
+4 14 4 14 10 
+5 12 7 19 12 
+6 10 2 20 12 
+7 13 3 16 10 
+8 15 5 19 13 
+9 10 4 18 8 
+10 15 6 16 11 
+ 
+The two varying factors here are 
+1. Type of compost 
+2. Species of chili 
+Find out: 
+1. Whether the type of chili has an effect on the harvest 
+2. Whether the type of compost has an effect on the harvest. 
+3. Whether there is  an interaction or joint effect between the  type of chili and type of 
+compost on the harvest.  
+ 

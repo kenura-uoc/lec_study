@@ -1,0 +1,188 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Latin Square Design
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+The Latin Square Design (LSD) 
+• A Latin square of order 𝑡 is a 𝑡 × 𝑡 array containing 𝑡 rows and 𝑡
+columns, in which the resulting 𝑡2 cells are filled with 𝑡 different
+symbols such that each symbol appears exactly once in each row
+and exactly once in each column.
+• The Latin Square Design (LSD) is another type of design that
+utilizes the blocking principle. It allows blocking in two directions
+and can be used to control two nuisance sources of variability in
+the system.
+--- Page 3 ---
+• Suppose that there are 𝑡 treatments. The experimental units are
+arranged into a 𝑡 × 𝑡 square with 𝑡 rows and 𝑡 columns. Each row is a
+level of the row factor, and each column is a level of the column factor.
+The treatments are assigned to the experimental units in rows and
+columns such that each treatment occurs once and only once in each
+row and each column. It is called a Latin Square Design, since the
+treatments are denoted by the Latin letters (i.e. A, B, C ...) and the design
+involves a square arrangement.
+• It is said that the rows and columns represent two restrictions on
+randomization. The experimental plan of the LSD is a 𝑡 × 𝑡 Latin square.
+A Latin square is considered to be an incomplete 𝑡 way classification,
+since the treatments do not occur at all the combinations of levels of the
+two blocking factors. Only 𝑡2 out of 𝑡3 possible combinations are
+considered.
+--- Page 4 ---
+• An example of a 5 × 5 Latin square is given below.
+• Note: For a certain value of 𝑡, there can be a large number of
+different 𝑡 × 𝑡 squares with the Latin square property.
+
+--- Page 5 ---
+Example: 
+Consider the example where five different feed compositions are tested for their effect
+on the amount of honey produced in honey bees. Suppose that five different types of
+bees are available and five methods of feeding the bees are employed. Therefore,
+there are two sources of variation other than the feed composition that are likely to
+influence the amount of honey produced. Method of feeding and type of bees can be
+used as the row and column factors, respectively. Suppose that the following 5 × 5
+Latin square layout was selected at random.
+Then assign the treatments to the letters at random.
+
+--- Page 6 ---
+The Statistical Model for a Latin Square Design 
+• The statistical model for a Latin square design can be written as follows. 
+• 𝑦𝑖𝑗𝑘=𝜇+𝛼𝑖+𝛽𝑗+𝜏𝑘+𝜖𝑖𝑗𝑘 ;    𝑖,𝑗,𝑘=1,2,...,𝑡
+• 𝑦𝑖𝑗𝑘 - observation in the 𝑖𝑡h row and 𝑗𝑡h column for the 𝑘𝑡h treatment
+• 𝜇 – grand or overall mean 
+• 𝛼𝑖 – effect of the 𝑖𝑡h row
+• 𝛽𝑗 – effect of the 𝑗𝑡h column 
+• 𝜏𝑘 – effect of the 𝑘𝑡h treatment 
+• 𝜖𝑖𝑗𝑘 - random error .
+--- Page 7 ---
+Assumptions 
+• Random errors, 𝜖𝑖𝑗𝑘’s are independently and identically distributed with mean
+zero and constant variance σ2. Furthermore, we assume that 𝜖𝑖𝑗𝑘’s are normally
+distributed.
+𝜖𝑖𝑗𝑘 ∼ 𝑁𝐼𝐷(0, 𝜎2)
+• We assume that
+• That is, the effects of all three factors, rows, columns and treatments are
+additive. There is no interaction between rows, columns, and treatments.
+• The hypotheses to be tested can be written in terms of treatment effects, 𝜏𝑘 as
+follows.
+𝐻0: 𝜏1 = 𝜏2 = ⋯ = 𝜏𝑡 = 0
+𝐻𝑎: 𝜏𝑘 ≠ 0 𝑓𝑜𝑟 𝑎𝑡 𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑘
+
+--- Page 8 ---
+Analysis of the LSD 
+• Total sum of squares of the observations can be partitioned into 
+components for rows, columns, treatments and error as follows. 
+• 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆(𝑅𝑜𝑤𝑠) + 𝑆𝑆(𝐶𝑜𝑙𝑢𝑚𝑛𝑠) + 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠) + 𝑆𝑆(𝐸𝑟𝑟𝑜𝑟)
+• The test statistic for testing equality in treatment means is
+• Under the null hypothesis, the test statistic is distributed as 𝐹 𝑡−1, (𝑡−2)(𝑡−1). 
+• Decision rule: Reject 𝐻0 at 𝛼 if 𝐹0 > 𝐹𝛼,𝑡−1, (𝑡−2)(𝑡−1). 
+
+--- Page 9 ---
+• The computing formulas for sums of squares are as follows.
+• The error sum of squares can be obtained as follows. 
+𝑆𝑆𝐸 = 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) − 𝑆𝑆(𝑅𝑜𝑤𝑠) − 𝑆𝑆(𝐶𝑜𝑙𝑢𝑚𝑛𝑠) − 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠) 
+
+--- Page 10 ---
+ANOVA Table
+Source of 
+Variation 
+Degrees of 
+Freedom 
+Sum of 
+Squares Mean Square 𝑭𝟎
+Treatments 𝑡 − 1 𝑆𝑆𝑇𝑟𝑡
+𝑀𝑆𝑇𝑟𝑡 =  𝑆𝑆𝑇𝑟𝑡
+𝑡 − 1 𝐹0 =𝑀𝑆𝑇𝑟𝑡
+𝑀𝑆𝐸
+Rows 𝑡 − 1 𝑆𝑆(𝑅𝑜𝑤𝑠) 
+𝑆𝑆(𝑅𝑜𝑤𝑠)
+𝑡 − 1
+Columns 𝑡 − 1 𝑆𝑆(𝐶𝑜𝑙𝑢𝑚𝑛𝑠)
+𝑆𝑆(𝐶𝑜𝑙𝑢𝑚𝑛𝑠)
+𝑡 − 1
+Error (𝑡 − 2)(𝑡 − 1) 𝑆𝑆𝐸 𝑀𝑆𝐸 = 𝑆𝑆𝐸
+(𝑡 − 2)(𝑡 − 1)
+Total 𝑡2 − 1 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) 
+Notice that the analysis of variance for the LSD is a simple extension of the RCBD. 
+--- Page 11 ---
+Estimation of Model Parameters 
+• The least squares estimates of model parameters can be obtained 
+as below. 
+ො𝜇 = 𝑦…
+ො𝛼𝑖 = 𝑦𝑖.. − 𝑦…
+መ𝛽𝑗 = 𝑦.𝑗. − 𝑦…
+Ƹ𝜏𝑘 = 𝑦..𝑘 − 𝑦…
+•
+--- Page 12 ---
+Example (Source: Statistical Methods by 
+Snecdecor and Cochran) 
+• A field experiment was conducted to compare the effect of five 
+spacing treatments on the yield of millet plants in a 5 × 5 Latin 
+Square. Data are given as follows. 
+Row 
+Column Row 
+Totals 1 2 3 4 5 
+1 𝐵 257 𝐸 230 𝐴 279 𝐶 287 𝐷 202 1255 
+2 𝐷 245 𝐴 283 𝐸 245 𝐵 280 𝐶 260 1313 
+3 𝐸 182 𝐵 252 𝐶 280 𝐷 246 𝐴 250 1210 
+4 𝐴 203 𝐶 204 𝐷 227 𝐸 193 𝐵 259 1086 
+5 𝐶 231 𝐷 271 𝐵 266 𝐴 334 𝐸 338 1440 
+Column 
+Totals 1118 1240 1297 1340 1309 
+𝑦..
+= 6304 
+--- Page 13 ---
+• Using the computing formulas for sums of squares, 
+Treatment 
+Totals 
+𝑨 𝑩 𝑪 𝑫 𝑬
+1349 1314 1262 1191 1188 
+
+--- Page 14 ---
+Therefore, 
+𝑆𝑆𝐸 = 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) − 𝑆𝑆(𝑅𝑜𝑤𝑠) − 𝑆𝑆(𝐶𝑜𝑙𝑢𝑚𝑛𝑠) − 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠)
+= 36,571.36 − 13,601.36 − 6,146.16 − 4,156.56 = 12,667.28
+
+--- Page 15 ---
+ANOVA Table
+Source of 
+Variation 
+Degrees of 
+Freedom Sum of Squares Mean Square 𝑭𝟎
+Treatments 
+(Spacing 
+treatments) 
+4 4,156.56 1039.14 𝐹0 = 0.984 
+Rows 4 13,601.36 3400.34 
+Columns 4 6,146.16 1536.54 
+Error 12 12,667.28 1055.6067 
+Total 24 36,571.36 
+--- Page 16 ---
+• From the 𝐹 distribution table, 𝐹0.05,4,12 = 3.26.
+• Since 𝐹0 = 0.984 < 3.26, we do not have enough evidence to reject
+H0 at 𝛼 = 0.05 and conclude that the treatment difference is not
+significant.
+• Note: Observe that there is no statistical requirement to compare
+the effects of spacing treatments of the experiment. Further note
+that two possible row and column blocking factors for this
+experiment would be the water and fertility gradients of soils,
+respectively.
+--- Page 17 ---
+Exercise
+• In an experiment to compare the effects of four different formulations of a rocket
+propellant (A, B, C, and D) on the observed burning rate, four batches of raw material
+and four different operators were used as rows and columns respectively, in a 4 × 4
+Latin Square. Data are given as follows.
+Construct the ANOVA table and test whether the treatments are significantly different.
+Use 𝛼 = 0.05.
+• Note: If the formulations are significantly different, mean comparisons have to be
+carried out appropriately.
+Batch of raw material 
+Operator 
+1 2 3 4 
+1 𝐴 23 𝐵 21 𝐶 20 𝐷 32 
+2 𝐵 16 𝐶 25 𝐷 29 𝐴 35 
+3 𝐶 19 𝐷 37 𝐴 27 𝐵 22 
+4 𝐷 27 𝐴 31 𝐵 21 𝐶 23 

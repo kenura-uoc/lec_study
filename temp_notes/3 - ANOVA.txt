@@ -1,0 +1,355 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Standard Experimental Designs and Analysis of Variance
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Standard Experimental Designs 
+• Experimental design determines the procedure followed in the
+assignment of experimental units or material to the considered
+conditions or treatments.
+• The experimental design used may vary depending on the nature of
+the experimental problem.
+• Completely Randomized Design (CRD), Randomized Complete Block
+Design (RCBD) and Latin Square Design (LDS) are a few standard
+experimental designs that we discuss in this course.
+--- Page 3 ---
+Completely Randomized Design (CRD) 
+• In a completely randomized design, the experimenter assigns the
+experimental units to the treatments completely at random so that each
+unit has the same chance of receiving any treatment considered.
+• These designs do not use blocking, and randomization is employed to
+control the effects of nuisance factors.
+• There can be different numbers of replicates assigned to different
+treatments.
+• The model for CRD takes the following form.
+𝑂𝑏𝑠𝑒𝑟𝑣𝑎𝑡𝑖𝑜𝑛 = 𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡 + 𝑡𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡 𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑒𝑟𝑟𝑜𝑟
+--- Page 4 ---
+Randomized Complete Block Design (RCBD) 
+• In a block design in general, the experimental units are divided into
+blocks and experimental units in each block are assigned to the
+treatments at random.
+• A block can be formed based on the level of a nuisance factor or a
+combination of levels of several nuisance factors.
+• Usually, blocking is done in such a way that experimental units within a 
+block are as homogenous as possible and experimental units between 
+blocks are not homogeneous. Further, it is assumed that the differences 
+in effects of the treatments are independent of the blocks. 
+• The model for block designs takes the following form. 
+𝑂𝑏𝑠𝑒𝑟𝑣𝑎𝑡𝑖𝑜𝑛 = 𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡 + 𝑡𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡 𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑏𝑙𝑜𝑐𝑘 𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑒𝑟𝑟𝑜𝑟
+--- Page 5 ---
+• There are two types block designs, namely complete block design and incomplete
+block design.
+• Randomized Complete Block Design: An R.C.B.D structure is any blocking scheme 
+in which the number of  experimental   units within a block is a multiple of the 
+number of treatments, and thus a complete set of treatments can be assigned 
+completely at random, in each block.
+• For example, with 𝑡 treatments and blocks consisting of 𝑐 × 𝑡 experimental units, 
+where 𝑐 is an integer, each treatment can be assigned to 𝑐 experimental units within 
+each block, at random. Commonest situation is 𝑐 = 1, in which case each block 
+consists of only 𝑡 experimental units and each treatment is randomly assigned to one 
+experimental unit in each block.
+• Incomplete Block Design: Sometimes, it may be impossible to apply each treatment
+in every block due to the number of units in a block being lesser than the number of
+treatments. An incomplete block design can be used in these cases.
+--- Page 6 ---
+Latin Square Design (LSD) 
+• Latin square design allows for two blocking factors, controlling variability 
+caused by two nuisance factors in the system. 
+• Each row represents a level of the row factor whereas each column represents 
+a level of a column factor.
+• If there are 𝑡 number of treatments, there should be 𝑡 number of rows and 
+columns so that each treatment occurs once in each row and column. 
+• Hence, we cannot observe each treatment at all combinations of the blocking 
+factors. 
+• The model for LSD takes the following form. 
+𝑂𝑏𝑠𝑒𝑟𝑣𝑎𝑡𝑖𝑜𝑛 = 𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡 + 𝑡𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡 𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑟𝑜𝑤 𝑏𝑙𝑜𝑐𝑘 𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑐𝑜𝑙𝑢𝑚𝑛 𝑏𝑙𝑜𝑐𝑘
+𝑒𝑓𝑓𝑒𝑐𝑡 + 𝑒𝑟𝑟𝑜𝑟
+--- Page 7 ---
+Types of Treatment Structures
+• One–way Treatment Structure 
+   The one-way treatment structure consists of a set of treatments where 
+   the treatments are the levels of a single factor. 
+  Example: A green house experiment is to be conducted to study  
+  the effect of Nitrogen on the height of tomatoes plants at the end 
+  of four weeks. Three levels of Nitrogen will be considered in the 
+  experiment and these 3 levels will be randomly assigned to a 
+  group of fifteen homogeneous plants. 
+--- Page 8 ---
+Types of Treatment Structures
+• Factorial Treatment Structure 
+   A factorial treatment structure consists of a set of treatment that are  
+   combinations the levels of two or more different factors. 
+• Two-way treatment structure is a two-way factorial arrangement. A 
+three way up to n-way treatment structure are also a factorial 
+arrangement.
+• As an example , if factor A has two levels and factor B has three levels, 
+then there is a two-way treatment structure consisting of  23 
+combinations of A and  B. There are 6 treatments in the experiment.  
+They are A1B1, A1B2, A1B3, A2B1, A2B2 and A2B3.
+--- Page 9 ---
+Types of Treatment Structures
+• Factorial Treatment Structure 
+   Example: A veterinary surgeon conducted an experiment using 
+   all combinations of two different surgical techniques and three 
+   different medications, to study the effect of these on the 
+   recovery time after a particular surgery, on dogs. Eighteen 
+   approximately similar dogs have been randomly assigned to the 
+   six treatments (factor combinations). 
+--- Page 10 ---
+Completely Randomized Design (CRD) 
+• A completely randomized design is a design in which treatments 
+are assigned to the experimental units completely at random so 
+that each experimental unit has the same chance of receiving any 
+treatment. 
+• The differences among experimental units assigned to the same 
+treatment are treated as the experimental error in CRD. 
+• Therefore, this type of design is suitable when the experimental 
+material or units are homogeneous. 
+--- Page 11 ---
+The advantages of CRD include the following. 
+1. Highly flexible. That is, it allows for any number of treatments and any number of 
+replicates. 
+2. Statistical analysis is relatively easier, even when there are different numbers of 
+replicates. 
+3. Analysis is simple even when there are missing data. 
+However, there are some disadvantages of using CRD. These include the following. 
+1. CRD does not make any restrictions or attempt at controlling the nuisance factors 
+that may exist in the system. This can lead to the introduction of environmental 
+variation to the error, causing relatively low accuracy. 
+2. Results can be misleading if the experimental units are not homogeneous. CRDs 
+are not often used for field experiments since there can be large variation among 
+experimental units and variability caused by nuisance factors. 
+3. Not appropriate when there is a large number of treatments which requires a large 
+number of experimental units. This could lead to increase the experimental error. 
+--- Page 12 ---
+Model for Completely Randomized Design 
+• Let 𝑦𝑖𝑗 be a random variable that represents the observation taken from 
+the 𝑗𝑡ℎ experimental unit receiving the 𝑖𝑡ℎ treatment where 𝑖 = 1,2,... ,𝑡
+and 𝑗 = 1, 2, . . . , 𝑛𝑖. 
+• Suppose that 𝜇𝑖 is the population mean of the 𝑖𝑡ℎ treatment and 𝜖𝑖𝑗 is the 
+error variable that represents sources of variation that are neglected in 
+an experiment. This includes the variability arising due to uncontrolled 
+factors, inherent variability to experimental units and background noise 
+in the environment and so on.  𝜖𝑖𝑗 is considered as a random variable 
+with mean zero. 
+• If 𝑡 is the number of treatments and 𝑛𝑖 is the number of replicates or 
+observations in the 𝑖𝑡ℎ treatment the model can be written as,  
+𝑦𝑖𝑗 = 𝜇𝑖 + 𝜖𝑖𝑗 𝑤ℎ𝑒𝑟𝑒 𝑖 = 1,2,…,𝑡 𝑎𝑛𝑑 𝑗 = 1,2, …, 𝑛𝑖 (1) 
+--- Page 13 ---
+Or alternatively, it can be written as, 
+𝑦𝑖𝑗 = 𝜇 + 𝜏𝑖 + 𝜖𝑖𝑗 𝑤ℎ𝑒𝑟𝑒 𝑖 = 1,2,… ,𝑡 𝑎𝑛𝑑 𝑗 = 1,2,…, 𝑛𝑖 (2) 
+In this model, 𝜇 is the grand or overall mean and 𝜏𝑖 is the effect of the 
+𝑖𝑡ℎ treatment. 
+𝜖𝑖𝑗’s are assumed to be normally and independently distributed 
+random variables with mean zero and variance 𝜎2. The variance 𝜎2 is 
+assumed to be constant for all levels of the treatment. 
+--- Page 14 ---
+Linear Statistical Models 
+• The models given by Equations (1) & (2) are called as linear statistical
+models since the observation 𝑦𝑖𝑗 is represented as a linear function of
+the model parameters. There are two types of linear statistical models.
+They are,
+1. Means model 
+2. Effects model 
+• The model given by equation (1) is called as the means model and the
+one given by equation (2) is called the effects model. Effects model
+includes a constant common to all the treatments and the treatment
+effect. The effects model is frequently used.
+--- Page 15 ---
+Analysis of Variance (ANOVA) 
+• Suppose that a certain factor has 𝑘 number of levels. More specifically, consider a case where 
+we have a quantitative response and a categorical factor which has k number of categories. In 
+order to observe whether a certain response changes over the levels of the considered factor, 
+graphical methods can be used. 
+• However, statistical methods can be used to obtain more objective conclusions. In order to 
+compare the means of two groups or conditions, a t test can be used. 
+• However, when 𝑘 is greater than 2, one might have to conduct several pairwise comparisons 
+to examine the equality of means. This approach is not appropriate due to many reasons. 
+• It can take a lot of effort and can be time consuming. 
+• Furthermore, type 1 error can increase due to application of several t tests. More specifically, 
+the probability of making an incorrect decision is 0.05 in one test. When we perform more 
+than one t test, the said probability increases, that is type 1 error increases. 
+• Hence, the requirement for a single test to determine whether there is a significant difference 
+among groups emerges. 
+• Analysis of Variance (ANOVA) which is a generalization of the t-test beyond two means can be 
+used as a suitable approach in examining equality of several means. 
+--- Page 16 ---
+• ANOVA can be described as a statistical technique used to analyse
+data obtained from different effects operating at the same time in
+order to determine whether there is a significant difference among
+these effects. Inferences about the means of different groups or
+conditions are drawn by analysing the variance of a variable under
+consideration.
+• Consider the equation of sample variance given by, 
+
+--- Page 17 ---
+• Squared terms estimate the deviation of the observations from the
+mean. The numerator is called the sum of squares, and the
+denominator is called the degrees of freedom.
+• Three main types of sample variances are estimated in ANOVA,
+namely total variance, error variance and treatment variance.
+• Total variance is estimated based on the deviation of observations
+from the grand mean, error variance based on the deviation of
+observations within treatments from the relevant treatment means
+and treatment variance based on deviation of treatment means
+from grand mean.
+--- Page 18 ---
+• There are two main types of ANOVA, namely one-way and two-way 
+ANOVA. They are named based on the number of factors considered in 
+the analysis. 
+• A one-way ANOVA is used when we are interested in studying the 
+effect of one factor or variable on a response. It is useful when a single 
+factor has more than two levels and tests whether at least two 
+treatments are different from each other. 
+• However, a major limitation in one-way ANOVA is, its inability to identify 
+which treatments are different. Post hoc tests have to be used if the null 
+hypothesis of equal means is rejected in ANOVA to detect the 
+treatments which are different.
+• ANOVA is widely used in analysis of experimental data. 
+• Let us consider the one-way ANOVA for the simplest experimental 
+design, CRD with a single factor. 
+--- Page 19 ---
+One-Way ANOVA in Completely Randomized 
+Design 
+• Let 𝑡 be the number of factor levels or treatments in a certain factor 
+whose effect we are interested in. To simplicity, let us start with an 
+experiment with a single factor with 𝑡 levels and 𝑛 equal replicates 
+for each level can be shown as given below. 
+• 𝑦𝑖𝑗 is the observation taken from the 𝑗𝑡ℎ experimental unit receiving 
+the 𝑖𝑡ℎ treatment where 𝑖 = 1,2, … 𝑡 and 𝑗 = 1,2, … 𝑛.
+--- Page 20 ---
+
+--- Page 21 ---
+• Here, 𝑦𝑡. and ത𝑦𝑡.are the total and mean of the observations from the 
+𝑡𝑡ℎ treatment respectively. 
+• 𝑦.. and 𝑦̅.. are the grand total and grand/ overall mean of 
+observations from all the treatments respectively. 
+• where 𝑁 is the total number of observations. 
+
+--- Page 22 ---
+• In an experiment involving a single factor with 𝑡 levels, we are 
+interested in determining whether or not the 𝑡 levels or treatments 
+are different with respect to their effect on the response. Therefore, 
+the following hypotheses are tested. 
+• Let 𝜇𝑖 be the population mean of 𝑖𝑡ℎ treatment, where 𝑖 = 1,2,…, 𝑡. 
+𝐻0: 𝜇1 = 𝜇2 = 𝜇3 = ⋯ = 𝜇𝑡
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑡 𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑝𝑎𝑖𝑟 𝑜𝑓 (𝑖,𝑗) 𝑤ℎ𝑒𝑟𝑒 𝑖 ≠ 𝑗
+• In other words, the null hypothesis states that the treatment means 
+are equal whereas the alternative hypothesis states that at least 
+one treatment mean is different from others. 
+--- Page 23 ---
+• Similarly, the above hypotheses can be written in terms of treatment 
+effects, 𝜏𝑖 as given below. 
+𝐻0: 𝜏1 = 𝜏2 = 𝜏3 = ⋯ = 𝜏𝑡 = 0 
+𝐻𝑎: 𝜏𝑖 ≠ 0 𝑓𝑜𝑟 𝑎𝑡 𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑖
+• There are three main assumptions made in conducting an analysis of 
+variance. They are as follows. 
+1. The treatment groups are independent of each other. Observations 
+within each treatment group are taken randomly and independently of 
+each other. 
+2. Each treatment group is drawn from a normally distributed 
+population. 
+3. All these populations have a common variance. 
+--- Page 24 ---
+Note that in real world experiments, the number of replicates of treatments can be different to 
+each other. Let us consider the general context of 𝑛𝑖 number of replicates for the 𝑖𝑡ℎ treatment 
+where 𝑖 = 1,2,3, … , 𝑡. Now consider 
+Between treatment sum of squares or Sum of Squares for Treatment (SSTrt) 
+𝑆𝑆𝑇𝑟𝑡 = σ𝑖=1
+𝑡 σ𝑗=1
+𝑛𝑖 𝑦𝑖. − 𝑦..
+2
+Within treatment sum of squares or Sum of Squares for Error (SSE) 
+𝑆𝑆𝐸 = σ𝑖=1
+𝑡 σ𝑗=1
+𝑛𝑖 𝑦𝑖𝑗 − 𝑦𝑖.
+2
+Total Sum of Squares 
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = σ𝑖=1
+𝑡 σ𝑗=1
+𝑛𝑖 𝑦𝑖𝑗 − 𝑦..
+2
+--- Page 25 ---
+ 
+
+--- Page 26 ---
+• Based on total law of variance, the observed variance of the 
+response can be partitioned into two main components with 
+respect to two sources of variation. Accordingly, total sum of 
+squares is partitioned into two components as shown below. 
+Similarly, the number of degrees of freedom can also be 
+partitioned. 
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡) + 𝑆𝑆(𝐸𝑟𝑟𝑜𝑟) 
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆𝑇𝑟𝑡 + 𝑆𝑆𝐸
+--- Page 27 ---
+• SS(Treatment) or 𝑆𝑆𝑇𝑟𝑡 is called sum of squares due to treatments 
+and SS(Error) or SSE is called sum of squares due to error. In the 
+experiment design altogether, there are N observations. Then 
+SS(Total) has (𝑁 − 1) degrees of freedom (d.f.). 
+• There are t levels of the factor or t  treatments therefore 𝑆𝑆𝑇𝑟𝑡 has 
+𝑡 − 1  d.f.
+• Within each treatment there are 𝑛𝑖 replicates therefore SSE has 
+σ𝑖=1
+𝑡 𝑛𝑖 − 1  d.f. which is equal to (𝑁 − 𝑡).
+--- Page 28 ---
+ANOVA table 
+Let 𝑡 be the number of treatments and 𝑁 be the total number of 
+observations. 
+Source of 
+variation 
+Degrees of 
+freedom 
+Sum of Squares (SS) Mean Sum of 
+Squares 
+F 
+Treatment 
+(Between 
+Treatments) 𝑡 − 1 𝑆𝑆𝑇𝑟𝑡 𝑀𝑆𝑇𝑟𝑡 = 𝑆𝑆𝑇𝑟𝑡
+𝑡 − 1 F=
+𝑀𝑆𝑇𝑟𝑡
+𝑀𝑆𝐸
+Error 
+(Within 
+Treatments) 𝑁 − 𝑡 𝑆𝑆𝐸 𝑀𝑆𝐸 = 𝑆𝑆𝐸
+𝑁 − 𝑡
+Total 𝑁 − 1 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) 
+--- Page 29 ---
+• Consider the mean squares of the sum of squares.
+𝑀𝑆𝑇𝑟𝑡 = 𝑆𝑆(𝑇𝑟𝑡)
+𝑡 − 1
+𝑀𝑆𝐸 = 𝑆𝑆𝐸)
+σ𝑖=1
+𝑡 𝑛𝑖 − 1  
+• It can be shown that,
+𝐸 𝑀𝑆𝐸 = 𝜎2        and              𝐸 𝑀𝑆𝑇𝑟𝑡 = 𝜎2 +
+𝑛𝑖 σ𝑖=1
+𝑎 𝜏𝑖
+2
+𝑡−1  .
+--- Page 30 ---
+• When there is no treatment effect both MSE and MSTrt estimates 
+   𝜎2. When there is a treatment effect MSTrt becomes larger than 𝜎2. 
+   Therefore, the hypothesis of no difference in treatment means can 
+    be performed by comparing MSE and MSTrt.
+• Therefore, the test statistic to test whether there is a difference
+between treatment means or treatment effect is the ratio between
+𝑀𝑆𝑇𝑟𝑡 and 𝑀𝑆𝐸
+𝐹 =
+𝑀𝑆𝑇𝑟𝑡
+𝑀𝑆𝐸 .
+--- Page 31 ---
+• The test statistic is the ratio between 𝑀𝑆𝑇𝑟𝑡 and 𝑀𝑆𝐸
+𝐹 = 𝑀𝑆𝑇𝑟𝑡
+𝑀𝑆𝐸 
+• Under the null hypothesis of equality in treatment means, both the
+numerator and the denominator estimate the same quantity. That is
+the variation due to random error. Hence, F must be close to 1, if
+the null hypothesis is true.
+• Meanwhile if the F ratio is large, the null hypothesis is rejected in
+favour of the alternative hypothesis. In order to compute the F
+ratio, we require both the between treatment variation and within
+treatment variation.
+• Therefore, we reject 𝐻0 at a significance level of 𝛼, if 𝐹 ≥ 𝐹𝛼, 𝑡−1, 𝑁−𝑡 .

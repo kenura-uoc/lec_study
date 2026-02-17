@@ -1,0 +1,253 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Comparisons among treatments
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Comparisons among treatments 
+• Hypotheses that are used in One-way ANOVA as follows:
+𝐻0: 𝜇1 = 𝜇2 = 𝜇3 = ⋯ = 𝜇𝑡
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑡 𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑝𝑎𝑖𝑟 𝑜𝑓 (𝑖,𝑗) 𝑤ℎ𝑒𝑟𝑒 𝑖 ≠ 𝑗
+OR
+𝐻0: 𝜏1 = 𝜏2 = 𝜏3 = ⋯ = 𝜏𝑡 = 0 
+𝐻𝑎: 𝜏𝑖 ≠ 0 𝑓𝑜𝑟 𝑎𝑡 𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑖 .
+• Recall that an overall 𝑭 test can be used to determine whether the 
+treatments are equal or not with respect to their effects on the 
+response variable of interest.   
+--- Page 3 ---
+• When the null hypothesis of equality in treatment means is rejected
+in favour of the alternative hypothesis in an ANOVA for the fixed
+effects model, it can be said that there are differences among
+treatments.
+• However, we cannot say which treatments are different following 
+the rejection of the null hypothesis in ANOVA. Hence, it is required 
+to make comparisons between treatments to determine which 
+treatments are different to each other. There are two approaches 
+used to compare treatments in practice. 
+• Contrasts (or orthogonal contrasts) – used for pre-planned 
+comparisons
+• Post hoc tests 
+--- Page 4 ---
+Multiple comparison methods
+• The ith treatment mean is defined as 𝜇𝑖 = 𝜇 + 𝜏𝑖
+• 𝜇𝑖 is estimated by ത𝑦𝑖.
+• Comparisons between treatment means are made in terms of
+either the treatment totals 𝑦𝑖. or the treatment averages ത𝑦𝑖.
+• The procedures for making these comparisons are usually called
+multiple comparison methods.
+--- Page 5 ---
+Contrasts 
+• Many multiple comparison methods use the idea of contrasts.
+• Comparisons to be made are decided based on research
+questions to be addressed before conducting the experiment.
+• It is important to specify meaningful contrasts.
+--- Page 6 ---
+Case 01: Comparison under equal replication
+• A contrast can be described as a linear combination of parameters
+𝜇1, 𝜇2, … 𝜇𝑡 of the form 
+where 𝑐1, 𝑐2, … 𝑐𝑡 are the contrast constants or coefficients such that
+σ𝑖=1
+𝑡 𝑐𝑖 = 0.
+
+--- Page 7 ---
+Example
+• Suppose that 𝑇1, 𝑇2 𝑇3 and 𝑇4 are four treatments or levels of a
+factor and each treatment has n number of replicates.
+• If we are interested in checking whether the average of first three 
+treatments is equal to the last treatment at the beginning of the 
+experiment, we could use the contrast
+𝜇1 + 𝜇2 +𝜇3 −3𝜇4
+where 𝑐1 = 𝑐2= 𝑐3= 1,  𝑐4 = −3 and σ𝑖=1
+4 𝑐𝑖 = 0.
+--- Page 8 ---
+• Hypotheses regarding treatments can be tested using meaningful 
+contrasts. 
+• A contrast in single factor analysis of variance can be estimated 
+using 
+Ƹ𝑐 = ෍
+𝑖=1
+𝑡
+𝑐𝑖𝑦𝑖.
+
+--- Page 9 ---
+• The variance of the estimator is given by
+• In general, 𝜎2 is unknown and can be estimated using the 
+unbiased estimator MSE.
+• Therefore, the estimated variance of the estimator can be written 
+as 
+
+--- Page 10 ---
+Using hypothesis tests 
+• The hypotheses given above can be tested using t test or an F test.
+T test
+Test statistic:
+Rejection criteria: We reject 𝐻0 if 𝑡0 > 𝑡𝛼
+2, 𝑁−𝑡
+
+--- Page 11 ---
+F test
+Test statistic 
+Rejection criteria: We reject 𝐻0 if 𝐹0 > 𝐹𝛼,1,𝑁−𝑡
+The sum of squares corresponding to contrast with a single degree 
+of freedom is 
+Hence the F statistic can be written as
+
+--- Page 12 ---
+Using confidence intervals 
+• Therefore the 100(1-𝛼)% confidence interval for the contrast, σ𝑖=1
+𝑡 𝑐𝑖𝜇𝑖
+when 𝜎2 𝑖𝑠 𝑢𝑛𝑘𝑛𝑜𝑤𝑛 is 
+• If the above confidence interval includes zero, we do not reject
+
+--- Page 13 ---
+Case 02: Comparison under unequal 
+replication
+• A few modifications have to be made in the above procedure when the 
+treatments have different numbers of replicates.
+• Let 𝑛𝑖 be the no of replicates in the ith treatment
+• A contrast can be described as a linear combination of parameters 
+𝜇1, 𝜇2, … , 𝜇𝑡 of the form
+• Where 𝑐1,𝑐2,…, 𝑐𝑡 are the contrast constants or coefficients such that 
+σ𝑖=1
+𝑡 𝑛𝑖𝑐𝑖 = 0.
+
+--- Page 14 ---
+Example
+• Suppose 𝑇1, 𝑇2 𝑎𝑛𝑑 𝑇3 are three treatment or levels of a factor 
+whose effect we are interested in.
+• The numbers of replicates in treatments are 4, 6 and 4 respectively.
+• The contrast 𝜇1 − 2(𝜇2 − 𝜇3) can be used.
+• Here 𝑐1 = 1 , 𝑐2 = −2, 𝑐3 = 2 and σ𝑖=1
+𝑡 𝑛𝑖𝑐𝑖 = 0
+• Furthermore 
+
+--- Page 15 ---
+• Accordingly,
+• T test : Test statistic
+• F test : Test statistic
+
+--- Page 16 ---
+Orthogonal Contrasts
+• Two contrasts 𝐶1 𝑎𝑛𝑑 𝐶2 with coefficients 𝑐𝑖 𝑎𝑛𝑑 𝜆𝑖 respectively, are 
+orthogonal if 
+• Under unequal replication, if 
+• When there are t number of treatments a certain set of orthogonal
+contrasts can contain at most (t-1) number of orthogonal contrasts. Sum
+of squares corresponding to each of these (t-1) orthogonal contrasts
+add up to the sum of squares due to treatments.
+
+--- Page 17 ---
+Example
+• Suppose that 𝑇1, 𝑇2 𝑇3 and 𝑇4 are four treatments or levels of a 
+factor whose effect we are interested in. Each treatmnet has n 
+number of replicates. Consider the three contrasts,
+𝜇1 − 𝜇2, 𝜇3 − 𝜇4 𝑎𝑛𝑑 𝜇1 + 𝜇2 − (𝜇3 + 𝜇4)
+• It can be shown that these three contrasts are orthogonal. 
+--- Page 18 ---
+Example 
+• Consider the previous example regarding the effect of RF power setting
+on the etch rate. There were four levels of RF power, namely 160, 180,
+200 and 220 W. Suppose that the experimenter is interested in
+addressing the following questions.
+1. Do the two lower RF power levels, 160W and 180W produce the same
+etch rate?
+2. Does the average of the two lower levels of RF power differ from the
+average of the two higher levels?
+3. Do the two higher RF power levels, 200W and 220W produce the
+same etch rate?
+--- Page 19 ---
+• Accordingly, the following contrasts were specified. 
+𝐶1 = 𝜇1 − 𝜇2, 𝐶2 = (𝜇1 + 𝜇2) − (𝜇3 + 𝜇4), 𝐶3 = 𝜇3 − 𝜇4
+There are 3 (= 4 − 1) contrasts and they are orthogonal. 
+Exercise: Show that the above linear combinations are orthogonal 
+contrasts.
+--- Page 20 ---
+Hypotheses to be tested 
+𝐻0: 𝜇1 − 𝜇2 = 0 𝑣𝑠 𝐻𝑎: 𝜇1 − 𝜇2 ≠ 0  
+𝐻0: (𝜇1 + 𝜇2) − (𝜇3 + 𝜇4) = 0 𝑣𝑠 𝐻𝑎:(𝜇1 + 𝜇2) − (𝜇3 + 𝜇4) ≠ 0 
+𝐻0: 𝜇3 − 𝜇4 = 0 𝑣𝑠 𝐻𝑎:𝜇3 − 𝜇4 ≠ 0 
+Coefficients (contrast constants) for the above three contrasts can be 
+shown as given below. 
+Contrast 𝝁𝟏 𝝁𝟐 𝝁𝟑 𝝁𝟒
+𝐶1 = 𝜇1 − 𝜇2 1 −1 0 0 
+𝐶2 = (𝜇1 + 𝜇2) − (𝜇3 + 𝜇4) 1 1 −1 −1 
+𝐶3 = 𝜇3 − 𝜇4 0 0 1 −1 
+--- Page 21 ---
+• Treatment means of each treatment are as follows
+• Using treatment means, contrasts can be estimated. 
+መ𝐶1 = ത𝑦1. − ത𝑦2.= 551.2 − 587.4 = −36.2 
+መ𝐶2 = ( ത𝑦1. + ത𝑦2.) − ( ത𝑦3. + ത𝑦4.) = (551.2 + 587.4) − (625.4 + 707.0) =   
+−193.8 
+መ𝐶3 = ( ത𝑦3. − ത𝑦4.) = 625.4 − 707.0 = −81.6 
+RF Power 
+160 180 200 220 
+Treatment Means (̅𝒚̅̅𝒊.) 551.2 587.4 625.4 707.0 𝑦̅.. =617.75 
+--- Page 22 ---
+• Sum of squares corresponding to each of these orthogonal 
+contrasts can be calculated. 
+
+--- Page 23 ---
+• Accordingly, the detailed one-way ANOVA table is as follows.
+•
+Source of variation 
+Degrees of 
+freedom 
+Sum of
+Squares (SS) Mean Square 𝑭𝟎
+Treatment-RF Power 
+(Between Treatments) 3 66,870.55 22,290.18 66.80 
+Orthogonal contrasts 
+𝐶1 =𝜇1−𝜇2 1 3276.10 3276.10 9.82 
+𝐶2 =(𝜇1+𝜇2)−(𝜇3+𝜇4) 1 46,948.05 46,948.05 140.69 
+𝐶3 =𝜇3−𝜇4 1 16,646.40 16,646.40 49.88 
+Error 
+(Within Treatments) 16 5339.20 333.70 
+Total 19 72,209.75 
+--- Page 24 ---
+• From the 𝐹 distribution table, 𝐹0.05,1,16 = 4.49. Since the computed 𝐹
+𝑟𝑎𝑡𝑖𝑜𝑠 for each contrast are greater than the critical value, 4.49, we 
+reject 𝐻0 corresponding to each contrast at 𝛼 = 0.05. 
+• Therefore, we conclude that there are significant differences in 
+mean etch rates between the two lower RF power levels 160W and 
+180W and between two higher RF power levels 200W and 220W at 
+5% significance level. 
+• Furthermore, we conclude that the average of two lower RF power 
+levels 160W and 180W differs significantly from the average of two 
+higher RF power levels 200W and 220W at 5% significance level. 
+--- Page 25 ---
+Exercise 01 
+Suppose that the data collected on the experimental units assigned to
+180W RF power setting are missing. Considering the data for other
+power settings, 160W, 200W and 220W only, construct the one-way
+ANOVA table and derive conclusions (α=0.05). Specify meaningful
+contrasts and construct the detailed ANOVA table showing the
+partitioning of treatment sum of squares into components.
+--- Page 26 ---
+Exercise 02
+An experiment was conducted to study the effect of consuming
+chocolate on cardiovascular health. A completely randomized
+design was used with three different types of chocolates, namely
+100 g of dark chocolate, 100 g of dark chocolate with 200 mL of full-
+fat milk and 200 g of milk chocolate. Each subject was given one of
+the chocolate types. The total antioxidant capacity of blood plasma
+of each subject was measured one hour after consuming the
+chocolate. The collected observations are given below.
+--- Page 27 ---
+100 g of dark 
+chocolate 
+100 g of dark chocolate with 200 
+mL of full-fat milk 
+200 g of milk 
+chocolate 
+118.8 105.4 98.7 
+122.6 101.1 94.7 
+115.6 102.7 97.8 
+113.6 97.1 99.7 
+119.5 98.6 
+115.9 100.9 
+Write the model and state the assumptions. 
+Construct the one-way ANOV A table and derive conclusions at α=0.05. 
+Specify meaningful contrasts and construct the detailed ANOV A table 
+showing the partitioning of treatment sum of squares into components. 

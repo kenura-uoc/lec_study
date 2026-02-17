@@ -1,0 +1,319 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Post Hoc Analysis
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+Post hoc analysis (Mean comparisons) 
+• When the null hypothesis of ANOVA is rejected, it only suggests that there are
+significant differences between means. However, it does not specify which of the
+treatment means differ. Therefore, further comparisons between group or
+treatments is required.
+• If you do not have any planned comparisons in mind, it is required to carry out
+multiple comparisons of treatment means appropriately.
+▪ Fisher Least Significant Difference (L.S.D) Method, Bonferroni Method, Dunnett’s
+Test, Tukey's Test are some of the multiple comparison methods to be discussed
+in this lesson.
+--- Page 3 ---
+Multiple comparisons
+• Analysis of variance (ANOVA) is just the first step in the
+analysis of data from designed experiments. Presentation of
+results is usually done in tabular form with treatment means
+and corresponding standard errors.
+
+--- Page 4 ---
+Graphical analysis
+• Simple graphical analysis methods like box plots can be used
+to study the variation of response across different levels of a
+factor as an initial step of multiple comparisons among
+treatment means.
+
+--- Page 5 ---
+Mean comparisons using t-test
+• Let 𝜇𝑖 and 𝜇𝑗 be the population means of 𝑖𝑡ℎ and 𝑗𝑡ℎ treatments
+respectively, where 𝑖, 𝑗 = 1,2, …, 𝑡.
+𝐻0: 𝜇𝑖 = 𝜇𝑗
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 ≠ 𝑗
+• Under the null hypothesis, the test statistic
+follows a 𝑡 distribution with 𝑁 − 𝑡 degrees of freedom. We reject 𝐻0
+at 𝛼 level of significance if ....
+
+--- Page 6 ---
+Example:
+
+--- Page 7 ---
+Mean comparisons using confidence intervals
+• It can be shown from the above that
+𝑡0 =
+𝑦𝑖. − 𝑦𝑗. − 𝜇𝑖 − 𝜇𝑗
+𝑀𝑆𝐸 1
+𝑛𝑖
++ 1
+𝑛𝑗
+follows a 𝑡 distribution with 𝑁 − 𝑡 degrees of freedom and therefore 
+𝑦𝑖. − 𝑦𝑗. ± 𝑡 𝑁−𝑡, 𝛼/2 𝑀𝑆𝐸 1
+𝑛𝑖
++ 1
+𝑛𝑗
+is a 1 − 𝛼 × 100% confidence interval for 𝜇𝑖 − 𝜇𝑗 . If the confidence interval calculated contains
+the value zero, we have no evidence to assume that the true difference is non-zero. Otherwise,
+we have evidence to do so.
+--- Page 8 ---
+Example:
+• A 95% confidence interval for the mean difference between control 
+and the average effects of Sulphur can be given as 
+• Since the interval does not contain zero, we conclude that the 
+mean difference is significant at 5% level of significance. 
+
+--- Page 9 ---
+Multiple comparisons
+• Each individual test conducted to compare treatments is involved
+with a 𝛼% chance of rejecting the null hypothesis when it is true.
+• It follows that when several comparisons are made at the same
+time in a single experiment, the probability of making at least one
+type I error in a family of comparisons can be very high. Hence, the
+overall confidence level becomes considerably small. Here, the
+probability of making any type I error is referred to as the
+experiment wise error rate (family-wise error rate) or the overall
+significance level.
+--- Page 10 ---
+• As the number of comparisons, 𝑚 increases the overall significance
+level increases.
+• Therefore, methods that consider simultaneous confidence levels
+as opposed to individual confidence levels are needed in this
+context.
+--- Page 11 ---
+Bonferroni method
+• When 𝑚 simultaneous confidence intervals, each with a
+confidence level 100 (1 − 𝛼) % are constructed, the overall
+confidence level is at least 100 (1 − 𝑚 𝛼) % and it is well
+less than 100 (1 − 𝛼) % .
+• The Bonferroni method for simultaneous confidence
+intervals ensures that the overall confidence level is at
+least 100 (1 − 𝛼) % by replacing with 𝛼 /𝑚.
+--- Page 12 ---
+Pairwise Comparisons 
+• There can be situations where the experimenter is interested in
+determining which treatments are different by comparing all pairs of
+𝑡 treatment means.
+• The Fisher Least Significant Difference (LSD) method and Tukey’s test
+are commonly used for making all pairwise comparisons. Bonferroni
+method is used to create simultaneous confidence intervals for
+comparing all possible comparisons ensuring that the overall
+confidence level is at least 100 (1 − 𝛼) % . However, Tukey’s test is
+preferred when the number of comparisons is large.
+• 𝑡 number of treatments will produce
+𝑡(𝑡−1)
+2 comparisons.
+--- Page 13 ---
+The Fisher Least Significant Difference (LSD) 
+Method 
+• LSD method is applied only when the overall null hypothesis of equality
+in treatment means is rejected in the ANOVA at a specified significance
+level.
+• This procedure controls error rate 𝛼 associated with an individual
+pairwise comparison.
+• However, it does not control experiment wise (family) error rate.
+• Therefore, the overall significance level becomes large as the number of
+treatments, 𝑡 increases.
+• It tests the following hypotheses.
+--- Page 14 ---
+• Let 𝜇𝑖 and 𝜇𝑗 be the population means of 𝑖𝑡ℎ and 𝑗𝑡ℎ treatments respectively, where 𝑖, 𝑗 = 1,2, …, 
+𝑡.
+𝐻0: 𝜇𝑖 = 𝜇𝑗
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 ≠ 𝑗
+• Under the null hypothesis, the test statistic
+follows a 𝑡 distribution with 𝑁 − 𝑡 degrees of freedom.
+• Accordingly, the treatment means are significantly different if
+|𝑦̅𝑖. − 𝑦̅𝑗.| > 𝐿𝑆𝐷
+where the Least Significant Difference (LSD) is given by 
+
+--- Page 15 ---
+Example
+• Consider the example on the effect of RF power setting on the etch
+rate.
+• Compare the treatments using the Fisher Least Significant
+Difference method.
+• Suppose that 𝛼 = 0.05. From the ANOVA table, 𝑁 − 𝑡 = 16 and 𝑀𝑆𝐸
+= 333.70.
+• From the 𝑡 distribution table, 𝑡0.025,16 = 2.120.
+• All treatments have an equal number of replicates (𝑛 = 5).
+
+--- Page 16 ---
+• There are 4 treatments, therefore, there will be 6 pairwise
+comparisons.
+• The absolute values of observed differences are,
+|𝑦̅1. − 𝑦̅2.| = |551.2 − 587.4| = 36.20 > 24.49
+|𝑦̅1. − 𝑦̅3.| = |551.2 − 625.4| = 74.20 > 24.49
+|𝑦̅1. − 𝑦̅4.| = |551.2 − 707.0| = 155.8 > 24.49
+|𝑦̅2. − 𝑦̅3.| = |587.4 − 625.4| = 38.0 > 24.49
+|𝑦̅2. − 𝑦̅4.| = |587.4 − 707.0| = 119.6 > 24.49
+|𝑦̅3. − 𝑦̅4.| = |625.4 − 707.0| = 81.6 > 24.49
+• All pairs of means are significantly different at 𝛼 = 0.05.
+• Therefore, the mean etch rate of each power setting is significantly
+different from the mean etch rate of any other power setting.
+--- Page 17 ---
+Tukey’s Test
+• Tukey’s test controls the experiment wise (family) error rate at a
+significance level of 𝛼.
+• Pairwise mean comparisons can be made by testing the following
+hypotheses.
+• Let 𝜇𝑖 and 𝜇𝑗 be the population means of 𝑖𝑡ℎ and 𝑗𝑡ℎ treatments
+respectively, where 𝑖, 𝑗 = 1,2, …, 𝑡.
+𝐻0: 𝜇𝑖 = 𝜇𝑗
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 ≠ 𝑗
+--- Page 18 ---
+• Under equal replication, this procedure is based on the
+distribution of studentized range statistic given by
+• where 𝑦̅𝑚𝑎𝑥 and 𝑦̅𝑚𝑖𝑛 are the largest and smallest sample
+treatment means among 𝑡 number of sample treatment
+means
+
+--- Page 19 ---
+• 𝑞𝛼(𝑝, 𝑓) is the percentile corresponding to a probability of 𝛼 in the
+right-hand tail of this distribution where 𝑝 is the number of
+treatments being compared and 𝑓 is the error degrees of freedom.
+𝑞𝛼(𝑝, 𝑓) is read from the Studentized Range Statistic table.
+• When the sample sizes are equal, the treatment means are
+significantly different if
+|𝑦̅𝑖. − 𝑦̅𝑗.| > 𝑇𝛼
+where,
+
+--- Page 20 ---
+• 100(1 − 𝛼)% confidence intervals for all pairwise differences 𝜇𝑖 − 𝜇𝑗
+for 𝑖 ≠ 𝑗 can be constructed as given below.
+• The procedure for unequal sample sizes is sometimes called as the
+Tukey–Kramer procedure. Accordingly, when sample sizes are
+different,
+
+--- Page 21 ---
+Example
+• Consider the example on the effect of RF power setting on the etch
+rate. Compare the treatments using Tukey’s test. (Suppose that 𝛼 =
+0.05)
+• From the ANOVA table, 𝑝 = 4, 𝑓 = 16 and 𝑀𝑆𝐸 = 333.70.
+• From the Studentized Range Statistic table, 𝑞0.05(4,16) = 4.05 at 𝛼 =
+0.05.
+• All treatments have an equal number of replicates (𝑛 = 5).
+
+--- Page 22 ---
+• There are 4 treatments, therefore, there will be 6 pairwise comparisons. 
+• The absolute values of observed differences are, 
+|𝑦̅1. − 𝑦̅2.| = |551.2 − 587.4| = 36.20 > 33.09 
+|𝑦̅1. − 𝑦̅3.| = |551.2 − 625.4| = 74.20 > 33.09 
+|𝑦̅1. − 𝑦̅4.| = |551.2 − 707.0| = 155.8 > 33.09 
+|𝑦̅2. − 𝑦̅3.| = |587.4 − 625.4| = 38.0 > 33.09 
+|𝑦̅2. − 𝑦̅4.| = |587.4 − 707.0| = 119.6 > 33.09 
+|𝑦̅3. − 𝑦̅4.| = |625.4 − 707.0| = 81.6 > 33.09 
+• All pairs of means are significantly different at 𝛼 = 0.05. 
+• Therefore, the mean etch rate of each power setting is significantly 
+different from the mean etch rate of any other power setting. 
+--- Page 23 ---
+Treatment versus control comparisons
+• Some experiments require each treatment to be compared with a control
+group.
+• If there are 𝑡 number of treatments, 𝑡 − 1 treatments will be compared with the
+control group, therefore there will be 𝑡 − 1 comparisons.
+• The procedure developed by Dunnett can be used to conduct these
+comparisons.
+• Suppose that control group is represented by treatment 1. The following
+hypotheses are tested.
+𝐻0: 𝜇𝑖 = 𝜇1
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇1 𝑓𝑜𝑟 𝑖 = 2, 3, …, 𝑡 − 1,𝑡
+• We reject 𝐻0 at 𝛼 if, 
+
+--- Page 24 ---
+• 𝑑𝛼(𝑡 − 1, 𝑓) is read from the table for Critical Values for Dunnett’s
+T est (two sided) where 𝛼 is the joint significance level associated
+with all 𝑡 − 1 comparisons and 𝑓 is the error degree of freedom. 𝑛𝑖
+and 𝑛1 are the number of replicates in 𝑖𝑡ℎ treatment and the control
+group respectively.
+• In general, it is better if the sample size of the control group is
+greater than that of the 𝑡 − 1 treatment groups, assuming that
+other treatments have an equal number of replicates. If 𝑛1 and 𝑛
+are the number of replicates in the control group and 𝑡 − 1
+treatments respectively, the ratio
+𝑛1
+𝑛 is selected so that it is
+approximately equal to 𝑡.
+--- Page 25 ---
+Example
+• Consider the example on the effect of RF power on the etch rate.
+Assuming that treatment 1 with RF power level of 160W is the
+control group, compare each treatment with the control group at 𝛼
+= 0.05.
+• From the ANOVA table, 𝑡 − 1 = 4 − 1 = 3, 𝑓 = 16 and 𝑀𝑆𝐸 = 333.70.
+• From the table for Critical Values for Dunnett’s T est (two sided),
+𝑑0.05(3,16) = 2.59.
+• All treatments have an equal number of replicates (𝑛 = 5).
+
+--- Page 26 ---
+• There are 4 treatments, therefore, there will be 3 comparisons.
+• The absolute values of observed differences are,
+|𝑦̅2. − 𝑦̅1.| = |587.4 − 551.2| = 36.2 > 29.92
+|𝑦̅3. − 𝑦̅1.| = |625.4 − 551.2| = 74.2 > 29.92
+|𝑦̅4. − 𝑦̅1.| = |707.0 − 551.2| = 155.8 > 29.92
+• Means of treatments are significantly different from the mean of
+control at 𝛼 = 0.05.
+• Therefore, we can conclude that all the RF power settings are
+significantly different from the control, 160 W RF power level.
+--- Page 27 ---
+Exercise 01
+Suppose that the data collected on the experimental units assigned 
+to 180W RF power setting are missing. Compare the treatments: RF 
+power settings, 160W, 200W and 220W using 
+i. LSD method 
+ii. Tukey’s test 
+iii. Dunnett’s test, assuming that treatment 4 is the control group.  
+--- Page 28 ---
+Exercise 02
+• Consider the exercise given on the effect of consuming chocolate 
+on cardiovascular health. 
+• Compare the treatments using 
+• LSD method 
+• Tukey’s test 
+--- Page 29 ---
+A Nonparametric alternative to the one-way 
+ANOVA 
+• Nonparametric methods can be utilized when the assumptions of
+parametric methods are violated.
+• The 𝐹 test ANOVA procedure relies on the normality assumption.
+• When the assumption of normality is violated, the need for an
+alternative method that does not depend on this assumption
+emerges.
+• The Kruskal–Wallis test is a nonparametric method used as an
+alternative method to the 𝐹 test ANOVA procedure.
+--- Page 30 ---
+Kruskal–Wallis test 
+• Rank the observations 𝑦𝑖𝑗’s in the ascending order from 1 to 𝑁.
+Assign any observations with the same values (tied observations)
+the average of the ranks. Let 𝑅𝑖𝑗 be the rank assigned to the 𝑗𝑡ℎ
+observation in the 𝑖𝑡ℎ treatment and 𝑛𝑖 be the number of replicates
+in the 𝑖𝑡ℎ treatment where 𝑖 = 1, 2, . . . , 𝑡 and 𝑗 = 1,2, . . . , 𝑛𝑖.
+• The test statistic is given by
+
+--- Page 31 ---
+• where 𝑅𝑖. is the sum of the ranks of observations in the 𝑖𝑡ℎ treatment, N is the
+total number of observations and 𝑆2 is the variance of the ranks.
+• If the data contains no tied observations 𝑆2 =
+𝑁(𝑁+1)
+12 .
+• Hence, the test statistic can be written as
+• Under the null hypothesis, 𝐻 is distributed approximately as 𝜒𝑡−1
+2 if 𝑛𝑖
+′𝑠 are
+reasonably large (𝑛𝑖 ≥ 5).
+
+--- Page 32 ---
+Rejection criteria 
+• We reject the null hypothesis at a significance level of 𝛼, if
+𝐻 > 𝜒𝑡−1,𝛼
+2
+.
+--- Page 33 ---
+Example
+• The etch rate data and their corresponding ranks are shown in 
+below figure
+

@@ -1,0 +1,340 @@
+--- Page 1 ---
+ST 2004
+Analysis of Variance and Design of 
+Experiments
+Randomized Complete Block Design
+Gayan Dharmarathne
+Department of Statistics,University of Colombo
+--- Page 2 ---
+The Randomized Complete Block Design 
+(RCBD) - Introduction
+• In a Completely Randomized Design (CRD), it is assumed that the experimental units are
+homogeneous.
+• If the experimental units are different, differences between experimental units might
+contribute to the observed variability in the response.
+• Hence, the experimental error will include both the random error due to unknown factors of
+variation and the variability between experimental units.
+• The MSE will be larger and the 𝐹 ratio will be smaller.
+• Therefore, it is not appropriate to use a CRD when the experimental units are heterogeneous.
+• In order to minimize the experimental error, the variability between experimental units must
+be removed from the experimental error.
+• Blocking may be useful in controlling certain nuisance sources of variability systematically.
+--- Page 3 ---
+• A block design allows us to investigate and compare the effects of considered
+treatments averaged over different experimental conditions.
+• The experimental units are grouped into blocks such that the units placed in
+the same block are more homogeneous and can be measured and studied
+under similar experimental conditions whereas the experimental units placed
+in different blocks are likely to yield different measurements even when they
+receive the same treatment.
+• According to studies, individual plots are designed to be relatively long and
+narrow in field experiments.
+• Blocks are placed to have minimum variation within each block whereas plots
+are designed and placed such that the entire range of variation within the
+block is sampled and units within a block are relatively similar.
+• The RCBD is a widely used experimental design that can be used to improve
+the accuracy with which comparisons are made among treatments.
+--- Page 4 ---
+The Randomized Complete Block Design 
+• In an RCBD, the experimental units are partitioned into blocks such that
+the units within a block are homogeneous into a reasonable level
+whereas units in different blocks are considerably different and a
+complete set of treatments are assigned to experimental units within
+each block completely at random.
+• The number of experimental units within a block is a multiple of the
+number of treatments and each treatment occurs the same number of
+times in each bock.
+• The term “complete” implies that all the treatments appear within each
+block.
+--- Page 5 ---
+Example
+• Suppose that there are 𝑡 treatments. One can construct an RCBD
+with 𝑡 treatments and 𝑏 blocks as follows.
+• First, divide the experimental units into b blocks, each with t units.
+Then, assign the treatments to experimental units within each block
+at random so that each treatment appears once in each block.
+• A simple lay-out of an RCBD with 5 treatments and 4 blocks is
+shown below. It can be seen how the treatments are assigned to
+experimental units within each block completely at random.
+--- Page 6 ---
+
+--- Page 7 ---
+Advantages of the RCBD 
+• In general, RCBD provides more accurate results than a CRD due to
+partitioning. Reduces the error variance by identifying or explaining some
+variability in the observations.
+• Easy to construct. When there is a certain number of natural or obvious blocks
+with at least 𝑡 number of experimental units, treatments can be assigned to
+experimental units completely at random. It is said that the blocks represent a
+restriction on randomization since randomization occurs only within the
+blocks.
+--- Page 8 ---
+Disadvantages of the RCBD 
+• Experimental units within a block must be homogenous for blocking to be
+effective.
+• Interactions between treatment effects and block effects may increase error.
+• Not suitable when there is a large number of treatments which causes the
+blocks to become too large.
+--- Page 9 ---
+The Statistical Model for the RCBD 
+• Let 𝑡 be the number of treatments and 𝑏 be the number of blocks.
+Suppose that we have one observation per treatment in each block
+and that treatments are assigned to experimental units within each
+block completely at random. An RCBD with 𝑡 treatments and 𝑏
+blocks is shown below.
+
+--- Page 10 ---
+• The effects model for the RCBD can be written as follows. 
+𝑦𝑖𝑗=𝜇+𝜏𝑖+𝛽𝑗+𝜖𝑖𝑗 ;    𝑖=1,2,...,𝑡 𝑎𝑛𝑑 𝑗=1,2,...,𝑏
+𝑦𝑖𝑗 - observation taken on the 𝑖𝑡h treatment in the 𝑗𝑡h block 
+𝜇 - grand or overall mean
+𝜏𝑖 - effect of the 𝑖 𝑡h treatment
+𝛽𝑗 - effect of the 𝑗𝑡h block
+𝜖𝑖𝑗 - random error associated with 𝑖𝑗𝑡h observation 
+--- Page 11 ---
+Assumptions of the Model 
+• Random errors, εij ’s are independently and identically distributed
+with mean zero and constant variance 𝜎2
+• Furthermore, we assume that εij ’s are normally distributed.
+εij ∼ NID(0, σ2)
+• We usually assume that σ𝑖=1
+𝑡 𝜏𝑖 = 0 and σ𝑗=1
+𝑏 𝛽𝑗 = 0.
+• That is, the treatment and block effects are additive.
+• There is no interaction between treatment factor and blocking
+factor.
+--- Page 12 ---
+• The following hypotheses can be used for testing the equality in 
+treatment means. 
+𝐻0: 𝜇1 = 𝜇2 = ⋯ = 𝜇𝑡
+𝐻𝑎: 𝜇𝑖 ≠ 𝜇𝑗 𝑓𝑜𝑟 𝑎𝑡𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑝𝑎𝑖𝑟 𝑜𝑓 (𝑖,𝑗) 𝑤h𝑒𝑟𝑒 𝑖 ≠ 𝑗
+• Equivalently, the hypotheses can be written in terms of treatment 
+effects, 𝜏𝑖 as follows. 
+𝐻0: 𝜏1 = 𝜏2 = ⋯ = 𝜏t = 0 
+𝐻𝑎: 𝜏𝑖 ≠ 0 𝑓𝑜𝑟 𝑎𝑡𝑙𝑒𝑎𝑠𝑡 𝑜𝑛𝑒 𝑖
+--- Page 13 ---
+Analysis of the RCBD 
+• Let 𝑁 = 𝑡𝑏 be the total number of observations. Let 𝑦𝑖. be the total of all
+the observations receiving the 𝑖𝑡h treatment, 𝑦.𝑗 be the total of all the
+observations in the 𝑗𝑡h block and 𝑦.. be the grand total of all the 𝑁
+observations.
+𝑦𝑖. = ෍
+𝑗=1
+𝑏
+𝑦𝑖𝑗 𝑖 = 1,2, … , 𝑡
+𝑦.𝑗 = ෍
+𝑖=1
+𝑡
+𝑦𝑖𝑗 𝑗 = 1,2, … , 𝑏
+𝑦.. = σ𝑖=1
+𝑡 σ𝑗=1
+𝑏 𝑦𝑖𝑗 = σ𝑖=1
+𝑡 𝑦𝑖. = σ𝑗=1
+𝑏 𝑦.𝑗
+--- Page 14 ---
+• ത𝑦𝑖. is the average of the observations receiving the i th treatment,
+• ത𝑦.𝑗 is the average of the observations in the j th block and ത𝑦.. is the 
+grand or the overall average of all the observations.
+ത𝑦𝑖.= 
+𝑦𝑖.
+𝑏 =
+σ𝑗=1
+𝑏 𝑦𝑖𝑗
+𝑏
+ത𝑦.𝑗= 
+𝑦.𝑗
+𝑡 =
+σ𝑖=1
+𝑡 𝑦𝑖𝑗
+𝑡
+ത𝑦..= 
+𝑦..
+𝑁 =
+σ𝑖=1
+𝑡 σ𝑗=1
+𝑏 𝑦𝑖𝑗
+𝑁
+--- Page 15 ---
+• The fundamental ANOVA equation for the RCBD can be written as 
+below. 
+σ𝑖=1
+𝑡 σ𝑗=1
+𝑏 𝑦𝑖𝑗 − ത𝑦..
+2
+= 𝑏σ𝑖=1
+𝑡 ത𝑦𝑖. − ത𝑦.. 2 + 𝑡 σ𝑗=1
+𝑏 ത𝑦.𝑗 − ത𝑦..
+2
++
+σ𝑖=1
+𝑡 σ𝑗=1
+𝑏 𝑦𝑖𝑗 − ത𝑦𝑖. − ത𝑦.𝑗 + ത𝑦..
+2
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠) + 𝑆𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) + 𝑆𝑆(𝐸𝑟𝑟𝑜𝑟) 
+𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) = 𝑆𝑆𝑇𝑟𝑡 + 𝑆𝑆𝐵 + 𝑆𝑆𝐸
+--- Page 16 ---
+• If the treatment and block effects are fixed, it can be shown that the
+expected values of mean squares are as follows.
+𝐸 𝑀𝑆𝑇𝑟𝑡 = 𝜎2 + 𝑏σ𝑖=1
+𝑡 𝜏𝑖
+2
+𝑡 − 1
+𝐸(𝑀𝑆𝐸) = 𝜎2
+• The test statistic for testing equality in treatment means is
+𝐹𝑜 = 𝑀𝑆𝑇𝑟𝑡
+𝑀𝑆𝐸
+• Under the null hypothesis, the test statistic is distributed as
+𝐹𝛼,(𝑡−1),(𝑏−1)
+• Rejection criteria: Reject 𝐻0 at 𝛼 if 𝐹0 > 𝐹𝛼, ,(𝑡−1), (𝑡−1)*(𝑏−1)
+--- Page 17 ---
+ANOVA Table 
+
+--- Page 18 ---
+• Computing formulas for the aforementioned sums of squares can be obtained by
+using the following identity.
+𝑦𝑖𝑗 − ത𝑦.. =( ത𝑦𝑖. − ത𝑦..)+( ത𝑦.𝑗 − ത𝑦..)+(𝑦𝑖𝑗 − ത𝑦𝑖. − ത𝑦.𝑗 + ത𝑦..)
+• The computing formulas are as follows.
+𝑆𝑆 𝑇𝑜𝑡𝑎𝑙 = ෍
+𝑖=1
+𝑡
+෍
+𝑗=1
+𝑏
+𝑦𝑖𝑗2 − 𝑦..2
+𝑁
+𝑆𝑆 𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡 = 1
+𝑏෍
+𝑖=1
+𝑡
+𝑦𝑖.
+2 − 𝑦..2
+𝑁
+𝑆𝑆 𝐵𝑙𝑜𝑐𝑘𝑠 = 1
+𝑡 ෍
+𝑗=1
+𝑏
+𝑦.𝑗
+2 − 𝑦..2
+𝑁
+• The error sum of squares can be obtained as follows.
+𝑆𝑆𝐸 = 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) − 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠) − 𝑆𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) 
+--- Page 19 ---
+Estimation of Model Parameters 
+• The population mean of the 𝑖𝑡h treatment is
+𝜇𝑖 = 𝜇 + 𝜏𝑖
+• The population mean of the 𝑖𝑡h treatment can be estimated by 
+ത𝑦𝑖. = (𝑦𝑖1 + 𝑦𝑖2 + ⋯ + 𝑦𝑖𝑏)
+𝑏
+• The least squares estimates of model parameters are as follows. 
+Ƹ𝜇 = ത𝑦.. = (𝑦11 + 𝑦12 + ⋯ + 𝑦1𝑏 + 𝑦21 + ⋯ + 𝑦2𝑏 + ⋯ + 𝑦𝑡1 + ⋯ + 𝑦𝑡𝑏)
+𝑡𝑏
+Ƹ𝜏𝑖=𝑦̅i. −𝑦̅..
+መ𝛽𝑗 =𝑦̅.j −𝑦̅..
+--- Page 20 ---
+• Accordingly, the fitted or predicted value of observation, 𝑦𝑖𝑗 can be 
+written as given below. 
+ො𝑦𝑖𝑗 = ො𝜇 + Ƹ𝜏𝑖 + መ𝛽𝑗 = ത𝑦.. + ത𝑦𝑖. − ത𝑦.. + ത𝑦.𝑗 − ത𝑦.. = ത𝑦𝑖.+ ത𝑦.𝑗 − ത𝑦..
+The residual for observation receiving the 𝑖𝑡h treatment in the 𝑗𝑡h 
+block is 
+𝑒𝑖𝑗 = 𝑦𝑖𝑗 − ො𝑦𝑖𝑗= 𝑦𝑖𝑗 − ത𝑦𝑖. + ത𝑦.𝑗 + ത𝑦..
+The statistical model for the RCBD 
+𝑦𝑖𝑗=𝜇 + 𝜏𝑖 + 𝛽𝑗 + 𝜖𝑖𝑗 ; 𝑖 = 1, 2, ... , 𝑡 𝑎𝑛𝑑 𝑗 = 1, 2, ... , 𝑏.
+--- Page 21 ---
+• The difference between any two treatment effects 𝑖 and 𝑖′ , 𝜏𝑖 − 𝜏𝑖′ is  
+estimated by 
+ത𝑦𝑖. − ത𝑦𝑖.′.
+• The difference between the two treatment effects, 𝜏𝑖 − 𝜏𝑖′ does not 
+contain the block effects and is independent of the block effects. 
+• The difference 𝜏𝑖 − 𝜏𝑖′ is assumed to be same in each block. 
+• The RCBD controls the variation caused by differences between 
+blocks. 
+--- Page 22 ---
+• Furthermore, the difference between effects of block 𝑗 and 𝑗’ ,         
+𝛽𝑗 − 𝛽𝑗′ is estimated by    
+ത𝑦.𝑗 − ത𝑦.𝑗′.
+• 𝛽𝑗 − 𝛽𝑗′ is independent of the treatment effects. 
+• The variance of the difference between any two treatment means 
+𝑖 and 𝑖′ equals to 𝑉( ത𝑦𝑖. − ത𝑦𝑖.′) = 
+2𝜎2
+𝑏 and it can be estimated using   
+2𝑀𝑆𝐸
+𝑏 .
+--- Page 23 ---
+Relative Efficiency of RCBD to CRD 
+The relative efficiency of RCBD to CRD is
+(𝑏 − 1)𝑀𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) + 𝑏(𝑡 − 1)𝑀𝑆𝐸
+(𝑡𝑏 − 1)𝑀𝑆𝐸
+If a CRD had been used instead of an RCBD, about
+b X (𝑏 − 1)𝑀𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) + 𝑏(𝑡 − 1)𝑀𝑆𝐸
+(𝑡𝑏 − 1)𝑀𝑆𝐸 replications are required instead of 𝑏 replications
+to obtain the same standard error of a treatment mean as with RCBD.
+Example: Suppose 𝑀𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) = 12.5, 𝑀𝑆𝐸 = 5.4 and 𝑏 = 𝑡 = 5. Then,
+• This means that, of a CRD had been used, about 6 replications instead of 5 
+would have been needed to obtain the same standard error of a treatment 
+mean as with RCBD.
+
+--- Page 24 ---
+Example 01 
+(Source: Design and Analysis of Experiments by D. C. Montgomery) 
+• A certain manufacturer of artificial veins is interested in studying
+the effect of four different levels of extrusion pressure on the
+occurrence of defects in tubes using an RCBD considering six
+batches of resin as blocks. The percentage of tubes in the
+production run that does not contain any defects (yield) is
+recorded and the data are given in the following table. (α=0.05)
+--- Page 25 ---
+Batch of Resin Block 
+Extrusion Pressure (PSI) 
+8500 8700 8900 9100 Block Totals 
+1 90.3 92.5 85.5 82.5 350.8 
+2 89.2 89.5 90.8 89.5 359.0 
+3 98.2 90.6 89.6 85.6 364.0 
+4 93.9 94.7 86.2 87.4 362.2 
+5 87.4 87.0 88.0 78.9 341.3 
+6 97.9 95.8 93.4 90.7 377.8 
+Treatment Totals 556.9 550.1 533.5 514.6 𝑦.. = 2155.1
+--- Page 26 ---
+Solution
+• Using computing formulas to calculate the sums of squares, 
+
+--- Page 27 ---
+Therefore, 
+𝑆𝑆𝐸 = 𝑆𝑆(𝑇𝑜𝑡𝑎𝑙) − 𝑆𝑆(𝑇𝑟𝑒𝑎𝑡𝑚𝑒𝑛𝑡𝑠) − 𝑆𝑆(𝐵𝑙𝑜𝑐𝑘𝑠) = 480.31 − 178.17 − 192.25
+= 109.89
+ANOVA table 
+Source of 
+Variation 
+Degrees of 
+Freedom Sum of Squares Mean Square 𝑭𝟎
+Treatments 
+(extrusion 
+pressure) 
+3 178.17 59.39 8.11
+Blocks (batches of 
+resin) 5 192.25 38.45
+Error 15 109.89 7.33
+Total 23 480.31
+--- Page 28 ---
+• From the 𝐹 distribution table, 𝐹0.05,3,15 = 3.29.
+• Since 𝐹0 = 8.11 > 3.29, we reject H0 at 𝛼 = 0.05 and conclude that
+the treatment means differ significantly. Therefore, the extrusion
+pressure significantly affects the mean yield.
+• Note: We need to carry out treatment comparisons appropriately
+as the F test suggests that the treatment means are different.
+--- Page 29 ---
+Example 02 
+• In a study to reduce stress on air traffic controllers, 3 alternative
+systems (i.e. treatments), A, B, and C have been proposed. Six
+controllers were chosen for the study and each controller had to
+use all 3 systems but in random order. The design was an RCBD
+with 6 blocks (i.e. 6 controllers) each consisting of 3 treatments
+(systems). The following data provide a measure of the stress for
+each controller on each system.
+--- Page 30 ---
+
+--- Page 31 ---
+Since F = 5.53 > F-value from F-tables with 2, 10 degrees of freedom, we reject the 
+hypothesis of no difference at 5% level. That is, we conclude that the 3 treatments 
+are different at 5% level of significance.
+--- Page 32 ---
+

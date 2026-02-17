@@ -1,0 +1,285 @@
+--- Page 1 ---
+UNIVERSITY OF COLOMBO, SRI LANKA 
+FACULTY OF SCIENCE 
+LEVEL II EXAMINATION IN SCIENCE -SEMESTER II -2023 
+ST 2004 -Analysis of Variance and Design of Experiments 
+(Two Hours) 
+Answer ALL Questions 
+No of questions: 04 
+No of pages: 08 
+Important Instructions to Candidates 
+• If a page or a part of this question paper is not printed, please inform the supervisor 
+immediately. 
+• Write the answers to these questions on writing papers provided. 
+• Write your Index Number on all pages of the answer script. 
+• Required statistical tables are attached at the end of the paper. 
+• All questions carry equal marks. 
+• Non-programmable calculators are allowed. 
+• Electronic devices capable of storing and retrieving text, including electronic dictionaries 
+and mobile phones are not allowed. 
+Page 1 of8 
+--- Page 2 ---
+Question 01. 
+a) State the three basic principles of experimental design together with one practical 
+b) 
+c) 
+use of each principle. (06 marks) 
+I. Briefly explain the design structure and treatment structure in the context 
+of design of experiments. (04 marks) 
+II. Identify the design structure and treatment structure of the following three 
+scenarios. (06 marks) 
+1. An experiment was conducted to study the effect of three types of 
+fertilizers on the height of a certain variety of plants at the end of 
+three months. Approximately thirty homogenous plants were 
+randomly assigned equally to the three fertilizer types. 
+11. An investigator is interested in studying the effect of four different 
+ingredients on the reaction time of a chemical process. Only four 
+runs can be made using one batch of new material and only four 
+runs can be made in a given day. It is possible that the reaction 
+time depends on batch of material and the day on which the 
+experiment is conducted. 
+111. Suppose that an experiment was conducted using all combinations 
+of two different lighting conditions and three different levels of 
+protein in chicken feed to investigate their effect on the number of 
+eggs laid by a certain breed of chickens. Thirty-six approximately 
+similar chickens were randomly assigned equally to all factor 
+combinations and the total number of eggs laid by each chicken in 
+a considered period was recorded. 
+I. State the assumptions on the experimental error ( E) t<!rms in linear 
+statistical models in general. (03 marks) 
+11. You are given the Cochran's Theorem as follows. 
+If all N observations of YiJ are independent and coming from the same 
+normal distribution with mean µ and variance CJ2 and SS(Total) is 
+decomposed into k sum of squares SSr; each with degrees of freedom 
+dfr, then SSr / <J2 terms are independent chi-square distributed random 
+Page 2 of 8 
+--- Page 3 ---
+Question 02. 
+variables with dfr degrees of freedom if I dfr = N -1 where r = 1,2,3, 
+... ,k. 
+Discuss the necessity of satisfying the above stated assumptions on E 
+terms to develop the F statistic for testing the hypothesis of equality in 
+treatment means or zero treatment effects in the Analysis of Variance 
+(ANOV A) table of a Completely Randomized Design (CRD) with 
+t treatments and N observations of Yij · (06 marks) 
+(Question 01: 25 marks) 
+a) Briefly explain the reason behind not applying the CRD in field experiments in 
+general. (03 marks) 
+b) The manufacturers of four different paint types claim that they have the same drying 
+time. To check the manufacturers' claim, 5 paint samples of each paint type were 
+tested in a controlled experimental setting assuring that the surfaces on which the 
+paints were applied were approximately homogeneous and the background factors 
+were kept constant as much as possible. The time in minutes until the paint was dry 
+enough for a second coat was recorded as the response of interest in the experiment. 
+You are given the following summarized data (Table 1) of the experiment for 
+analyzing the data using the CRD. 
+Table 1: Drying times of paints in minutes 
+Paint 1 Paint 2 
+128 144 
+137 133 
+135 142 
+124 146 
+141 130 
+Column totals 665 695 
+Paint 3 
+139 
+142 
+140 
+142 
+140 
+703 
+Paint 4 
+150 
+142 
+135 
+140 
+153 
+720 2783 l 
+Grand 
+total 
+I. Justify the application of CRD for analyzing the data in the above 
+experiment. (03 marks) 
+II. Write down the null and alternative hypotheses to be tested using the 
+ANOV A table in the effect form for assessing the effects of paint types on 
+the drying time. (02 marks) 
+Page 3 of8 
+--- Page 4 ---
+c) 
+Question 03. 
+III. Calculate the relevant statistics and complete the ANOV A table . 
+Hint: You are given that the total sum of squares (SS(Tota l)) equals to 
+2 2 
+932.55 and the formula for computing SS(Treatment) = Li YL - ~ 
+ni N 
+in standa rd notations. You are also supposed to round off all the 
+calculati ons to two decimal places. (07 marks) 
+IV. Test the above stated hypotheses in part II at 0.05 level of significance and 
+make your conclusion on the claim of the manufacturers. Hint: You may 
+use the attached F distribution table at the end of the paper for your 
+calculations. (04 marks) 
+V. Comment on the requirement of further comparing different paint type s on 
+the drying time following the outcome of the above hypothes is test. 
+(02 marks) 
+I. Briefly explain the difference between pre-planned comparisons anJ post 
+hoc analyses. (02 mark s) 
+II. Briefly explain the difference between Fishe r Least Significant Difference 
+(LSD) method and Tukey's test on carrying out mean comparisons in 
+general. (02 marks) 
+(Question 02: 25 marks) 
+a) An experiment was designed by a particular firm to evaluate 3 file management 
+systems A, Band C involving 5 different word processing operators. Each of the 5 
+operators was trained on each of the 3 systems in random order. The times taken (in 
+weeks) to learn the above 3 file management systems by 5 operators are given in 
+the table (Table 2) below. 
+Table 2: Time taken to learn file management systems in weeks 
+·operator 
+System 
+1 2 3 4 5 
+A 16 19 14 13 18 
+B 16 17 13 12 17 
+C 24 22 19 18 22 
+Page4of8 
+--- Page 5 ---
+I. Identify the blocking factor giving reasons if you are informed that the 
+Randomized Complete Block Design (RCBD) should be used to analyze the 
+data of this study. 
+II. Identify the treatments of this study giving reasons. 
+(03 marks) 
+(03 marks) 
+III. You are given the following partial Minitab output (Output l) of analyzing 
+above data. 
+Output 1: Analysis results ofRCBD 
+Analysis of Variance 
+Source DF Adj SS Adj MS F-Value P-\falue 
+System 2 103.333 51.6667 56.36 0.000 
+Operator 4 64.667 16.1667 17.64 0.000 
+Error 8 7.333 0.9167 
+Total 14 175.333 
+Note: Consider Adjusted Sum of Squares (Adj SS) as same as the usual Sum 
+of Squares discussed in the class. 
+Tukey Simultaneous Tests for Differences of Means 
+Difference 
+of System Difference SE of Simultaneous 95% Adjusted 
+Levels of Means Difference Cl T-Value P-Value 
+B-A -1.000 0.606 (-2.730, 0.730) -1.65 0.281 
+C-A 5.000 0.606 (3.270, 6.730) 8.26 0.000 
+C-B 6.000 0.606 (4.270, 7.730) 9.91 0.000 
+Individual confidence level= 97.87% 
+1. Write down the statistical model that must have been fitted in this 
+study in standard notations. (02 marks) 
+11. Write down the null and alternative hypotheses to be tested using the 
+ANOVA table in the effect form for assessing the effects of 
+treatments that you have identified in part JI above. (02 marks) 
+Ill. Test the above stat~d hypotheses at 0.05 level of significance and 
+make your conclusions. (03 marks) 
+iv. Jf it is appropriate, identify the most effective level(s) of treatments 
+giving reasons. (04 marks) 
+v. Test the significance of the blocking fact.or that you have identified 
+in pa1t I above and interpret the praclical meaning of the finding. 
+(03 marks) 
+Page 5 of8 
+--- Page 6 ---
+b) 
+I. Briefly explain the difference between RCBD and Incomplete Block Design 
+(IBD). (02 marks) 
+II. Briefly explain the reason and how the Balanced Incomplete Block Design 
+(BIBO) is implemented in practice.. (03 marks) 
+(Question 03: 25 marks) 
+Question 04. 
+a) A plant biologist conducted an experiment to compare the yields of 4 varieties of 
+peanut s (A, B, C, D). A plot of land was divided into 16 subplots in two directions 
+( 4 rows and 4 columns) considering the potential changes in the soil fertility and 
+soil water gradien ts of subp lots of land. You are given the data structure of the 
+experiment in Table 3 and the partial Minitab output of analyzing the given data 
+using a particular statist ical linear model in Output 2. 
+Table 3: Data structure of the experiment 
+Response (yield in kilograms) 
+Column 
+Row 1 2 3 
+1 26.7 (C) 19.7 (A) 29 (B) 
+2 23.1 (A) 21.7 (8) 24.9 (D) 
+3 29.3 (B) 20.1 (D) 29 (C) 
+4 25.1 (D) 17.4 (C) 28.7 (A) 
+Output 2: Partial analysis result of the fitted model-
+Factor Information 
+Factor Type Level s Values 
+Row Fixed 4 1, 2, 3, 4 
+Column Fixed 4 1, 2, 3, 4 
+Peanut type Fixed 4 A, B, C, D 
+Analysis of Variance 
+Source DF Adj SS Adj MS F-Value P-Value 
+Row 3 12.61 4.203 1.78 0.251 
+Column 3 245.91 81.971 34.67 0.000 
+Peanut type 3 52.46 17.488 7.40 0.019 
+Error 6 14.19 2.365 
+Total 15 321.99 
+4 
+29.8 (D) 
+29(C) 
+27.3 (A) 
+35.1 (B) 
+Page 6 of8 
+--- Page 7 ---
+I. Identify the appropriate design structure and the treatments of this study 
+giving reasons. (04 marks) 
+II. Justify your decision on the design structure above using the information 
+given in Output 2. (04 marks) 
+III. Write down the statistica l linear model that must have been fitted to obtain 
+the Output 2 in standard notations. (02 marks) 
+IV. Write down the null and alternative hypotheses to be tested in the effect 
+form using the ANOV A table for assessing the effects of treatments that you 
+have identified in part~ above_. (02 marks) 
+V. Test the above stated hypotheses at 0.05 level of significance and make your 
+conclusions. (03 marks) 
+VI. Test the significance ofrow and column factors at 0.05 level of significance. 
+(02 marks) 
+VII. Comment on the appropriateness of dropping insignificant row or column 
+factors (if any) and refit the model. (03 r,rnrks) 
+b) Suppose an additional uncontrollable quantitative variable X has been measured 
+while conducting the above experiment from each of the subplots. Output 3 gives 
+the partial Minitab output of introducing X variable as a covariate into the above 
+fitted model. 
+Output 3: Partial analysis result of the updated model 
+Analysis of Variance 
+Source DF Adj SS Adj MS F- Value P- Value 
+X 1 0.061 0.0611 0 .02 0.889 
+Row 3 11.446 3.8153 1.35 0.358 
+Column 3 244.852 81.6172 28.89 0.001 
+Peanut type 3 51.725 17.2415 6.10 0 .040 
+Error 5 14.126 2.8252 
+Total 15 321.989 
+I. Compare the estimated ".alues of the constant variance (0'2 ) of the error 
+terms or the responses of the initial and the updated models . (02 marks) 
+II. Discuss the impact of keeping the X variable on the significance of other 
+factors in the updated model by compar ing with the initial model. 
+(03 marks) 
+(Question 04: 25 marks) 
+Page 7 of8 
+--- Page 8 ---
+F Distribution Table 
+Critical Values of the F-Distribut.ion: a= 0.05 
+Denom. Numerator Degrees of Freedom 
+d.f. 1 2 3 4 5 6 " ' 8 9 10 
+1 161.448 199.500 215.707 224.583 230.162 233.986 236.768 238.88:l 240,543 2-41.882 
+2 18.513 19.000 19.164 19.247 19.296 19.330 19,353 19.3i2 19.385 19.396 
+3 10.128 9.,552 9.277 9.117 9.01.3 8.941 8.887 8.845 8.812 8,786 
+4 7.709 6.944 6.591 6.388 6.256 6.163 6.094 6.041 5.999 5.964 
+5 6.608 5.786 5.409 5.192 5.050 4.950 :f.876 4.818 4.772 4.735 
+6 5.987 5.l43 4.757 4.534 4.387 4.284 4.207 4,147 4.099 4.060 
+'1 I 5.591 4.7:37 4.347 4.120 3.972 3.866 3.787 3.72fi 3.677 3.637 
+8 5.318 4.459 4.066 3.838 3.687 3.581 3.500 3.438 3.388 3.347 
+9 5.117 4.256 3.863 3.633 3.482 3.374 3.293 3.23(1 3.179 3.137 
+10 4.965 4.103 3.708 3.:178 3.326 3.217 3.135 3.072 3.020 2.978 
+11 4,844 3.982 3.587 3.357 3.20,1 3.095 3.012 2.948 2.896 2.854 
+12 4.747 3.885 3.490 3.259 3.106 2.996 2.913 2.849 2.796 2.753 
+13 4.667 3.806 3.411 3.179 3.025 2.915 2.832 2.767 2.714 2.671 
+14 4.600 3.739 3.344 3.112 2.958 2.848 2.764 2.699 2.646 2.602 
+15 4.543 3.682 3.287 3.056 2.901 2.i90 2.707 2.641 2 .. 588 2.544 
+16 4.494 3.634 3,239 3.007 2.852 2.741 2.657 2.591 2.538 2.494 
+17 4,451 3.592 3.197 2.965 2.810 2.699 2.614 2.548 2.494 2.450 
+18 4.414 3.555 3.160 2.928 2.773 2.661 2.577 2.510 2.456 2.412 
+19 4.381 3.522 3.127 2.895 2.740 2.628 2.544 2.477 2.423 2.378 
+20 4.351 3.493 3.098 2.866 2.711 2.599 2.514 2.441' 2.393 2.348 
+End 
+a ■■■■ ••••••••••••••• ■■■ n ■ m ■■■ •••••~•• ■■ nm ■■■ a ■■■ m ■■■■■■■■■■ m ■■■ n ■■■ ■ a ■■■ a ■■ • 
+Page 8 of 8 
